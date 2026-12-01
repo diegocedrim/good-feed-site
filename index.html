@@ -3,26 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Good Feed — 30 de novembro de 2026</title>
+<title>Good Feed — 1 de dezembro de 2026</title>
 <style>
   :root {
     --bg: #faf6ef;
     --card: #fffdf8;
     --text: #2b2620;
     --muted: #7a6f62;
-    --accent: #a0522d;
-    --rule: #e8dfd1;
-    --why: #f3ebdd;
+    --accent: #b5652b;
+    --line: #e8dfd1;
   }
   @media (prefers-color-scheme: dark) {
     :root {
       --bg: #1c1915;
       --card: #24201b;
-      --text: #ebe3d6;
+      --text: #ece4d8;
       --muted: #a89c8c;
-      --accent: #e0a070;
-      --rule: #3a342c;
-      --why: #2e2922;
+      --accent: #e0a06a;
+      --line: #3a332b;
     }
   }
   * { box-sizing: border-box; }
@@ -36,27 +34,37 @@
   }
   main { max-width: 680px; margin: 0 auto; padding: 48px 22px 64px; }
   header { text-align: center; margin-bottom: 48px; }
-  header h1 { font-size: 2.6em; margin: 0; letter-spacing: -0.01em; font-weight: normal; }
+  header h1 { font-size: 2.6rem; margin: 0; letter-spacing: -0.01em; font-weight: normal; }
   header .date { color: var(--muted); font-style: italic; margin: 6px 0 14px; }
-  header .greeting { margin: 0; }
+  header .hello { margin: 0; }
   h2 {
-    font-size: 1.15em; font-weight: normal; text-transform: uppercase; letter-spacing: 0.08em;
-    color: var(--accent); border-bottom: 1px solid var(--rule); padding-bottom: 8px; margin: 56px 0 24px;
+    font-size: 1.25rem; font-weight: normal; letter-spacing: 0.02em;
+    border-bottom: 1px solid var(--line); padding-bottom: 8px; margin: 56px 0 24px;
   }
-  article { background: var(--card); border: 1px solid var(--rule); border-radius: 10px; padding: 22px 24px; margin-bottom: 26px; }
-  article img { width: 100%; height: auto; border-radius: 6px; display: block; margin-bottom: 16px; }
-  article h3 { font-size: 1.25em; line-height: 1.3; margin: 0 0 4px; font-weight: bold; }
-  article h3 a { color: var(--text); text-decoration: none; border-bottom: 1px solid var(--rule); }
-  article h3 a:hover { color: var(--accent); border-color: var(--accent); }
-  .source { color: var(--muted); font-size: 0.85em; font-style: italic; margin: 0 0 12px; }
+  article {
+    background: var(--card); border: 1px solid var(--line); border-radius: 10px;
+    padding: 22px 24px; margin-bottom: 24px;
+  }
+  article img {
+    width: 100%; height: auto; max-height: 360px; object-fit: cover;
+    border-radius: 6px; margin-bottom: 14px; display: block;
+  }
+  article h3 { font-size: 1.2rem; line-height: 1.35; margin: 0 0 4px; font-weight: bold; }
+  article h3 a { color: var(--text); text-decoration: none; }
+  article h3 a:hover { color: var(--accent); text-decoration: underline; }
+  .source { color: var(--muted); font-size: 0.85rem; margin: 0 0 12px; text-transform: uppercase; letter-spacing: 0.05em; }
   article p { margin: 0 0 10px; }
-  .why { background: var(--why); border-radius: 6px; padding: 8px 12px; font-size: 0.92em; margin: 12px 0 0; }
-  footer { text-align: center; margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--rule); color: var(--muted); }
+  .why { color: var(--accent); font-style: italic; font-size: 0.95rem; margin: 0; }
+  a { color: var(--accent); }
+  footer {
+    text-align: center; margin-top: 64px; padding-top: 28px;
+    border-top: 1px solid var(--line); color: var(--muted); font-size: 1.05rem;
+  }
   @media (max-width: 480px) {
     body { font-size: 17px; }
     main { padding: 32px 14px 48px; }
+    header h1 { font-size: 2.1rem; }
     article { padding: 18px 16px; }
-    header h1 { font-size: 2.1em; }
   }
 </style>
 </head>
@@ -65,149 +73,143 @@
 
 <header>
   <h1>Good Feed</h1>
-  <p class="date">segunda-feira, 30 de novembro de 2026</p>
-  <p class="greeting">Bom dia, Diego, e boa semana! Hoje tem dinossauro descrito por brasileiros, tigres voltando para casa e o mistério do gelo escorregadio. Pega o café. ☕</p>
+  <p class="date">terça-feira, 1 de dezembro de 2026</p>
+  <p class="hello">Bom dia, Diego! Primeiro dia de dezembro — pega o café e vem ver o que o mundo tem de bonito hoje.</p>
 </header>
 
 <h2>🌌 Foto do dia</h2>
 <article>
-  <img src="https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/november/BeaverMoon_Keolin_3200.jpg" alt="A Lua cheia passando ao lado do aglomerado das Plêiades, com seu brilho azulado" loading="lazy">
-  <h3><a href="https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/" target="_blank" rel="noopener">Supermoon Before Star Cluster</a></h3>
-  <p class="source">NASA APOD · Zubuyer Kaolin</p>
-  <p>A superlua da semana passada, fotografada em Daca (Bangladesh), quase encostando nas Plêiades. A Lua passa na frente desse aglomerado todo mês até 2029, e depois só volta a fazer isso em 2042.</p>
+  <img src="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/DimorphosDidymos_Hera_960.jpg?w=960&amp;h=1074&amp;fit=clip" alt="Asteroides Didymos e Dimorphos fotografados pela sonda Hera">
+  <h3><a href="https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/" target="_blank" rel="noopener">Asteroids Didymos and Dimorphos After Impact</a></h3>
+  <p class="source">NASA APOD · Crédito: ESA, missão Hera</p>
+  <p>Quatro anos depois de a sonda DART acertar o pequeno Dimorphos de propósito, a Hera chegou para conferir o resultado: a "lua" do asteroide ganhou uma área achatada do tamanho de um estádio.</p>
 </article>
 
 <h2>🔬 Ciência &amp; Espaço</h2>
 
 <article>
-  <img src="https://agencia.fapesp.br/files/post/59705.jpg" alt="Reconstituição de um dinossauro herbívoro" loading="lazy">
-  <h3><a href="https://agencia.fapesp.br/pesquisadores-brasileiros-descrevem-nova-especie-de-dinossauro-herbivoro-do-reino-unido/59705" target="_blank" rel="noopener">Pesquisadores brasileiros descrevem nova espécie de dinossauro herbívoro do Reino Unido</a></h3>
-  <p class="source">Agência FAPESP</p>
-  <p>Um fóssil encontrado no Reino Unido em 2001 passou 25 anos esperando um nome. Agora, uma equipe de pesquisadores brasileiros mostrou que se trata de uma espécie nova de dinossauro herbívoro. O exemplar era um jovem, com uns 4 a 5 metros de comprimento e cerca de 1,5 tonelada.</p>
-  <p class="why">Por que é legal: paleontologia brasileira dando nome a dinossauro do outro lado do Atlântico.</p>
-</article>
-
-<article>
-  <h3><a href="https://phys.org/news/2026-11-ice-slippery-millimeter-slicker.html" target="_blank" rel="noopener">Why ice is so slippery—just a millimeter of sliding can make it slicker</a></h3>
-  <p class="source">Phys.org</p>
-  <p>Physicists have argued for more than a century about why ice is slippery. A new study adds a twist: the surface gets noticeably slicker after sliding only about a millimetre. In other words, part of the slipperiness is created by the motion itself, not just a property the ice already had.</p>
-  <p class="why">Por que é legal: uma coisa que todo mundo “sabe”, e que a ciência ainda está desvendando.</p>
-</article>
-
-<article>
-  <h3><a href="https://www.sciencedaily.com/releases/2026/11/261128193114.htm" target="_blank" rel="noopener">Earth’s tectonic engine may have switched on 2.5 billion years ago</a></h3>
+  <img src="https://www.sciencedaily.com/images/1920/supernova-remnant-pa-30.webp" alt="Remanescente de supernova Pa 30">
+  <h3><a href="https://www.sciencedaily.com/releases/2026/11/261130004243.htm" target="_blank" rel="noopener">A star exploded nearly 850 years ago — and somehow survived</a></h3>
   <p class="source">ScienceDaily</p>
-  <p>Ancient rocks keep a chemical fingerprint of Earth’s very first crust. About 2.5 billion years ago, that fingerprint suddenly disappears from the record. Geologists read this as the moment the planet changed how it builds and recycles its surface, a sign that something like modern plate tectonics had started.</p>
+  <p>In 1181, sky-watchers in Japan, China and the Arab world recorded a "guest star." Its remnant, Pa 30, about 7,500 light-years away, has now been imaged in unprecedented detail with the Gemini North telescope. What looked like smooth streaks turned out to be chains of remarkably uniform gas knots, each wider than Neptune's orbit — and right in the middle sits a "zombie star" that outlived its own explosion.</p>
+  <p class="why">Why it's cool: medieval chroniclers and modern telescopes, looking at the same star 845 years apart.</p>
+</article>
+
+<article>
+  <img src="https://agencia.fapesp.br/files/post/59719.jpg" alt="Abelhas africanizadas">
+  <h3><a href="https://agencia.fapesp.br/primeiro-soro-do-mundo-contra-veneno-de-abelhas-africanizadas-chega-a-fase-final-de-testes/59719" target="_blank" rel="noopener">Primeiro soro do mundo contra veneno de abelhas africanizadas chega à fase final de testes</a></h3>
+  <p class="source">Agência FAPESP</p>
+  <p>Desenvolvido ao longo de mais de uma década por Unesp, Instituto Vital Brazil e Instituto Butantan, o soro "antiapílico" usa anticorpos que neutralizam as toxinas do veneno. Um contrato entre o Cevap-Unesp e o Vital Brazil permite produzir os lotes-piloto para a fase 3 dos testes clínicos — o último passo antes do registro na Anvisa e da distribuição gratuita pelo SUS.</p>
+  <p class="why">Por que é legal: ciência brasileira resolvendo um problema bem brasileiro — e que nenhum outro país tinha resolvido.</p>
 </article>
 
 <h2>🌱 Natureza &amp; Animais</h2>
 
 <article>
-  <img src="https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/27112901/original2-768x512.jpg" alt="Tigre fotografado por armadilha fotográfica na floresta" loading="lazy">
-  <h3><a href="https://news.mongabay.com/2026/11/tigers-reclaim-lost-territory-in-thailand-as-conservation-efforts-start-to-pay-off/" target="_blank" rel="noopener">Tigers reclaim lost territory in Thailand as conservation efforts start to pay off</a></h3>
-  <p class="source">Mongabay</p>
-  <p>In 2025, camera traps in Thailand’s Salak Phra sanctuary photographed five Indochinese tigers, two of them cubs, which means the cats are breeding there again. It follows a decade of work bringing back the deer and other prey that tigers need. Across the wider Western Forest Complex, tigers went from about 40 in 2007 to more than 140 in 2024.</p>
-  <p class="why">Por que é legal: devolva a comida, e o tigre volta sozinho.</p>
-</article>
-
-<article>
-  <img src="https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/30055453/Jingophrys-tanogogo_Mongabay1-768x512.jpg" alt="Pequeno sapo-de-chifre marrom sobre folhas" loading="lazy">
-  <h3><a href="https://news.mongabay.com/short-article/2026/11/five-new-frogs-just-dropped-in-the-indian-himalayas-and-one-of-them-eats-snails-whole/" target="_blank" rel="noopener">Five new frogs just dropped in the Indian Himalayas. And one of them eats snails whole</a></h3>
-  <p class="source">Mongabay</p>
-  <p>Four years of surveys in Arunachal Pradesh turned up five new species of tiny horned frogs, nearly doubling their genus from 6 to 11 known species. One of them, Jingophrys tanogogo, swallows snails whole, shell and all. No other frog in its family had been seen doing that.</p>
-</article>
-
-<article>
-  <img src="https://super.abril.com.br/wp-content/uploads/2026/11/SI_Por-que-os-gatos-nao-comem-na-beira-do-potinho_site.jpg" alt="Gato comendo ração em um pote" loading="lazy">
-  <h3><a href="https://super.abril.com.br/mundo-estranho/por-que-os-gatos-nao-comem-na-beira-do-potinho/" target="_blank" rel="noopener">Por que os gatos não comem na beira do potinho?</a></h3>
+  <img src="https://super.abril.com.br/wp-content/uploads/2026/11/SI_Bugio-ruivo-de-mato-grosso-CAPA-Alouatta-matogrossensis_site.jpg" alt="Guariba-vermelho-do-Mato-Grosso">
+  <h3><a href="https://super.abril.com.br/ciencia/duas-novas-especies-de-guaribas-ou-bugios-sao-descobertas-na-amazonia/" target="_blank" rel="noopener">Duas novas espécies de guaribas, ou bugios, são descobertas na Amazônia</a></h3>
   <p class="source">Superinteressante</p>
-  <p>Quem tem gato conhece a cena: o pote ainda tem ração nas bordas, mas o bicho mia como se estivesse vazio. A explicação mais popular é a “fadiga do bigode”: as vibrissas são órgãos sensoriais cheios de receptores, e encostar nas paredes do pote seria incômodo. A Super conta o que se sabe e o que ainda é palpite.</p>
-  <p class="why">Por que é legal: talvez seja hora de comprar um pote mais largo.</p>
+  <p>Depois de mais de 80 anos sem novidades no gênero, um grande estudo genômico, com primeira autora do INPA, descreveu dois novos bugios: o guariba-vermelho-do-Pantepui, de dorso dourado, e o guariba-vermelho-do-Mato-Grosso, castanho-avermelhado com uma faixa nas costas. Apesar de parecidos à primeira vista, os dois nem são parentes próximos. Com eles, sobe para 16 o número de espécies conhecidas de guaribas.</p>
+  <p class="why">Por que é legal: os macacos mais barulhentos da floresta ainda guardavam segredos.</p>
+</article>
+
+<article>
+  <img src="https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/01072143/Cover_PAC_CRCL-768x512.png" alt="Recife de ostras comunitário na Louisiana">
+  <h3><a href="https://news.mongabay.com/2026/12/small-community-projects-are-helping-bring-the-worlds-lost-oyster-reefs-back/" target="_blank" rel="noopener">Small community projects are helping bring the world's lost oyster reefs back</a></h3>
+  <p class="source">Mongabay</p>
+  <p>In Louisiana, the Pointe-au-Chien Indian Tribe and local partners built a reef out of bags of recycled oyster shells back in 2019. It now shields the shoreline and gives baby oysters a place to settle — this year monitors counted 45 live oysters per square meter, the best result yet. The piece looks at similar small, local restoration efforts around the world.</p>
+  <p class="why">Why it's cool: yesterday's dinner shells become tomorrow's reef.</p>
+</article>
+
+<article>
+  <img src="https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/30075953/NKV_4360-Mesoamerican-common-mustached-bat-768x512.jpg" alt="Morcego-bigodudo mesoamericano">
+  <h3><a href="https://news.mongabay.com/2026/11/hidden-bat-diversity-in-the-tropical-americas-points-to-overlooked-conservation-risks/" target="_blank" rel="noopener">Hidden bat diversity in the tropical Americas</a></h3>
+  <p class="source">Mongabay</p>
+  <p>A new study in Nature Communications suggests that the 435 known bat species of the Neotropics may be hiding 95 or more "cryptic" species — animals that look identical to known ones but are genetically distinct. The researchers mapped hotspots of this hidden diversity, including the Ecuadorian Amazon and the forests of Panama and Costa Rica, so conservation can target them.</p>
+  <p class="why">Why it's cool: some of our neighbors in the night sky still don't have names.</p>
 </article>
 
 <h2>🧑‍🤝‍🧑 Histórias Humanas</h2>
 
 <article>
-  <img src="https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-30-at-08.41.16.jpeg" alt="Alison dos Santos discursando ao receber prêmio" loading="lazy">
-  <h3><a href="https://www.sonoticiaboa.com.br/2026/11/30/alison-piu-melhor-atleta-mundo-2026" target="_blank" rel="noopener">Alison Piu faz história ao ser eleito melhor atleta do mundo e emociona com discurso; vídeo</a></h3>
+  <img src="https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/12/elke-2026-12-01T090512.331.jpg" alt="Irmãos Landim">
+  <h3><a href="https://www.sonoticiaboa.com.br/2026/12/01/dez-irmaos-brasileiros-guinness-911-anos" target="_blank" rel="noopener">Dez irmãos brasileiros entram para o Guinness: juntos eles têm 911 anos somados</a></h3>
   <p class="source">Só Notícia Boa</p>
-  <p>O barreirista paulista Alison dos Santos, o Piu, foi eleito pela World Athletics o atleta do ano de 2026. No palco, fez um discurso emocionado sobre coragem e sobre aprender a se aceitar como é.</p>
-  <p class="why">Por que é legal: um brasileiro no topo do atletismo mundial, e com um discurso à altura.</p>
+  <p>Os irmãos Landim, da Bahia, com idades entre 84 e 99 anos, agora detêm o recorde de maior idade somada entre dez irmãos vivos: 911 anos e 249 dias, superando uma família americana. O recorde foi verificado em Salvador no aniversário de 99 anos da irmã mais velha, Zélia. Cinco deles moram juntos num terreno batizado de "Vila Morena", em homenagem à mãe — e a família já soma 35 filhos, 55 netos e 10 bisnetos.</p>
+  <p class="why">Por que é legal: quase um milênio de histórias numa mesma mesa de almoço.</p>
 </article>
 
 <article>
-  <img src="https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-30-at-10.10.33.jpeg" alt="Jovem narrador peruano com microfone" loading="lazy">
-  <h3><a href="https://www.sonoticiaboa.com.br/2026/11/30/menino-narrava-jogo-montanha-libertadores" target="_blank" rel="noopener">Menino que narrava jogo do alto da montanha abriu a final da Libertadores e realiza sonho; vídeo</a></h3>
-  <p class="source">Só Notícia Boa</p>
-  <p>Em 2025, o adolescente peruano Cliver Huamán Sánchez narrou a final da Libertadores do alto de um morro, porque não conseguiu entrar no estádio. O vídeo viralizou, ele foi contratado pela Telemundo e, um ano depois, apresentou a cerimônia de abertura da final de 2026, em Montevidéu.</p>
-</article>
-
-<article>
-  <h3><a href="https://www.sciencedaily.com/releases/2026/11/261130004241.htm" target="_blank" rel="noopener">600 years of collective happiness research points to one surprisingly simple secret</a></h3>
-  <p class="source">ScienceDaily</p>
-  <p>A group of happiness researchers, with about 600 years of combined work between them, compared notes on what actually makes a good life. Close, strong relationships came out near the top. They also argue happiness is something you build through meaningful activity, gratitude and generosity, not something that just happens to you.</p>
-  <p class="why">Por que é legal: um bom motivo para mandar mensagem para um amigo hoje.</p>
+  <img src="https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Screenshot-2026-11-30-at-5.38.12PM.png" alt="McGee, o cão de assistência, na formatura">
+  <h3><a href="https://www.goodnewsnetwork.org/assistance-dog-receives-dogtorate/" target="_blank" rel="noopener">Service dog receives a "Dogtorate" for helping his owner through university</a></h3>
+  <p class="source">Good News Network</p>
+  <p>At York St John University in the UK, McGee the lurcher walked across the stage next to his owner, Dr. Jan Hanson, who earned her doctorate in Education. Hanson is neurodivergent and has a hearing impairment, and McGee supported her through every stage of her studies — fittingly, her research is about helping neurodivergent graduates move into work. The university awarded him an honorary "Dogtor of Education."</p>
+  <p class="why">Why it's cool: the most well-deserved honorary degree of the year.</p>
 </article>
 
 <h2>🛠️ Tecnologia, História &amp; Curiosidades</h2>
 
 <article>
-  <h3><a href="https://www.sciencedaily.com/releases/2026/11/261128014306.htm" target="_blank" rel="noopener">Scientists discover something unexpected in 1,000-year-old melon seeds</a></h3>
-  <p class="source">ScienceDaily</p>
-  <p>Melon seeds dug up at a medieval Chinese port tell a story of travel and taste. The seeds suggest the fruit came from South Asia and was much less sweet than the melons we eat today. Its jade-green flesh may also explain why melons show up in Chinese art of the period.</p>
-</article>
-
-<article>
-  <img src="https://super.abril.com.br/wp-content/uploads/2026/11/SI_e-verdade-que-95-dos-pensamentos-que-temos-todo-dia-sao-negativos_site.jpg" alt="Ilustração de uma cabeça com pensamentos" loading="lazy">
-  <h3><a href="https://super.abril.com.br/mundo-estranho/e-verdade-que-95-dos-pensamentos-que-temos-todo-dia-sao-negativos/" target="_blank" rel="noopener">É verdade que 95% dos pensamentos que temos todo dia são negativos?</a></h3>
+  <img src="https://super.abril.com.br/wp-content/uploads/2026/11/SI_Arqueologos-acham-na-Italia-um-anfiteatro-romano-de-120-metros-maior-do-que-se-imaginava_site.jpg" alt="Anfiteatro romano na Úmbria">
+  <h3><a href="https://super.abril.com.br/historia/anfiteatro-romano-e-encontrado-em-regiao-central-da-italia/" target="_blank" rel="noopener">Anfiteatro romano é encontrado em região central da Itália</a></h3>
   <p class="source">Superinteressante</p>
-  <p>Aquela estatística de “60 mil pensamentos por dia, a maioria negativos ou repetidos” circula até em perfis de universidades, mas ninguém acha a fonte. O próprio pesquisador a quem ela é atribuída disse que não faz ideia de onde saiu. A Super mostra o que a ciência de verdade já conseguiu medir sobre o fluxo dos nossos pensamentos.</p>
-  <p class="why">Por que é legal: uma ótima notícia: sua cabeça provavelmente não é 95% negativa.</p>
+  <p>Perto de Foligno, na Úmbria, três anos de escavações e prospecções geofísicas revelaram que o anfiteatro da antiga cidade de Fulginia é bem maior do que se pensava: cerca de 120 metros, com uma arena de 76 metros — e em ótimo estado de conservação. A campanha mais recente encontrou um anel externo e parte da entrada sul, com restos de abóbada.</p>
+  <p class="why">Por que é legal: um dos maiores anfiteatros da Itália estava escondido debaixo do campo.</p>
 </article>
 
 <article>
-  <img src="https://img.atlasobscura.com/jgwoi6AQDlECy_wxllM_I1-OZd4Yg_qrE4XXf9FEtVo/rs:fill:12000:12000/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL2Fzc2V0/cy8yMDBkZjZkZjY4/YWZiYmYyNWRfYmln/Zm9vdCBwcmludC5q/cGc.jpg" alt="Molde de uma grande pegada" loading="lazy">
-  <h3><a href="https://www.atlasobscura.com/articles/bigfoot-footprint-records-released-here-s-what-we-know" target="_blank" rel="noopener">Bigfoot Footprint Records Released: Here’s What We Know</a></h3>
-  <p class="source">Atlas Obscura</p>
-  <p>The US Forest Service has quietly posted its “Bigfoot/Sasquatch Records”, including a 1982 investigation into 15-inch footprints in Oregon’s Umatilla National Forest. The biologist who examined them noticed a stride that never varied, prints that were oddly shallow and debris swept neatly aside. A Border Patrol tracker called it “a very clever attempt to perpetrate a hoax.”</p>
-  <p class="why">Por que é legal: até o Pé-Grande tem processo arquivado no governo.</p>
+  <img src="https://www.sciencedaily.com/images/1920/super-ice-strength-testing.webp" alt="Teste de resistência do gelo reforçado">
+  <h3><a href="https://www.sciencedaily.com/releases/2026/11/261129014726.htm" target="_blank" rel="noopener">A forgotten old idea inspires "super ice" as strong as concrete</a></h3>
+  <p class="source">ScienceDaily</p>
+  <p>Decades ago, engineers discovered that ice mixed with wood pulp ("pykrete") was surprisingly tough. A team at the Hebrew University of Jerusalem revisited the idea with cellulose nanocrystals and a custom protein that grips both ice and cellulose. The result, "BioPykrete," handles about 10 times more compression than plain ice — on par with ordinary concrete — and bends instead of shattering. Still a proof of concept, it could one day help build in polar regions.</p>
+  <p class="why">Why it's cool: building material you could, in theory, make out of water and plants.</p>
 </article>
 
 <h2>🎨 Arte &amp; Design</h2>
 
 <article>
-  <img src="https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/11/elke-2026-11-30T094721.938.jpg" alt="Chico Buarque e Milton Nascimento" loading="lazy">
-  <h3><a href="https://www.sonoticiaboa.com.br/2026/11/30/chico-buarque-e-milton-nascimento-melhores-musicas-mundo" target="_blank" rel="noopener">Canções de Chico Buarque e Milton Nascimento são eleitas entre as 100 melhores músicas do mundo</a></h3>
-  <p class="source">Só Notícia Boa</p>
-  <p>A revista americana Paste publicou sua lista das 100 melhores canções de todos os tempos, e o Brasil aparece duas vezes. “Construção”, de Chico Buarque (1971), ficou em 57º lugar, e “Tudo Que Você Podia Ser”, na voz de Milton Nascimento (1972), em 69º.</p>
-  <p class="why">Por que é legal: trilha sonora pronta para o resto do café.</p>
+  <img src="https://www.thisiscolossal.com/wp-content/uploads/2026/11/tsai-6.jpg" alt="Banquinho de madeira com vitral de fruta">
+  <h3><a href="https://www.thisiscolossal.com/2026/11/mary-tsai-stained-glass-wooden-stools/" target="_blank" rel="noopener">Please Be Seeded: Stained-glass fruits and veggies illuminate Mary Tsai's wooden stools</a></h3>
+  <p class="source">Colossal</p>
+  <p>Philadelphia designer Mary Tsai (who works as kodamari) builds stools in walnut, cherry and maple, each set with a round stained-glass panel showing a slice of tomato, peach, eggplant or even a banana peel. She wanted to bring stained glass out of churches and windows and into everyday furniture — and a music stand is next.</p>
+  <p class="why">Why it's cool: a sunlit tomato you can sit on.</p>
 </article>
 
 <article>
-  <h3><a href="https://www.positive.news/uk/fresh-designs-rethink-formal-wear-for-disabled-bodies/" target="_blank" rel="noopener">Fresh designs rethink formal wear for disabled bodies</a></h3>
-  <p class="source">Positive News</p>
-  <p>Suits, gowns and dress shoes are usually designed for one kind of body, standing up. A London exhibition called Dress Coded showed formal wear designed from the start around disabled people, including wheelchair users. The aim is to make clothing that is both elegant and comfortable, and to question who formal wear is really for.</p>
+  <img src="https://www.thisiscolossal.com/wp-content/uploads/2026/11/miracles-1.jpg" alt="Página do Livro dos Milagres de Augsburgo">
+  <h3><a href="https://www.thisiscolossal.com/2026/11/the-book-of-miracles-augsburger-wunderzeichenbuch/" target="_blank" rel="noopener">Omens and otherworldly phenomena fill the 16th-century "Book of Miracles"</a></h3>
+  <p class="source">Colossal</p>
+  <p>Painted in Augsburg in the 1550s, this album holds nearly 170 vivid gouache and watercolor scenes of comets, multiple suns, dragons and great floods — a Renaissance attempt to make sense of the sky's strange signs. It only resurfaced in 2007 and is attributed to Hans Burgkmair the Younger and Heinrich Vogtherr the Younger.</p>
+  <p class="why">Why it's cool: what science communication looked like 470 years ago.</p>
+</article>
+
+<article>
+  <img src="https://th-thumbnailer.cdn-si-edu.com/R4Yb_KQLoKxFiyr2iCnuGHx4Bag=/420x240/filters:focal(512x346:513x347)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/ca/93/ca936f43-1ec1-4600-9a55-1348c38640bf/gettyimages-2306017659.jpg" alt="Antigo Museu da Acrópole em Atenas">
+  <h3><a href="https://www.smithsonianmag.com/smart-news/shuttered-for-nearly-20-years-the-old-acropolis-museum-in-athens-just-reopened-with-antiquities-and-contemporary-art-in-time-transcending-conversation-180989952/" target="_blank" rel="noopener">After nearly 20 years, the old Acropolis Museum in Athens reopens</a></h3>
+  <p class="source">Smithsonian Magazine</p>
+  <p>The first museum ever built in modern Greece — a modest stone building right next to the Parthenon — had been closed for almost two decades. It now reopens with a new idea: ancient pieces displayed side by side with contemporary art, letting the two eras talk to each other.</p>
+  <p class="why">Why it's cool: an old house on the most famous hill in the world, given a second life.</p>
 </article>
 
 <h2>📜 Neste dia</h2>
 <article>
-  <h3><a href="https://pt.wikipedia.org/wiki/Ernst_Chladni" target="_blank" rel="noopener">30 de novembro de 1756: nasce Ernst Chladni, o homem que desenhou o som</a></h3>
+  <h3><a href="https://pt.wikipedia.org/wiki/Metro_de_Buenos_Aires" target="_blank" rel="noopener">1913 — Buenos Aires inaugura o primeiro metrô da América Latina</a></h3>
   <p class="source">Wikipédia</p>
-  <p>O físico e músico alemão Ernst Chladni espalhava areia sobre placas de metal e as fazia vibrar com um arco de violino. A areia fugia das partes que vibravam e se juntava nas linhas paradas, formando desenhos geométricos que hoje levam o nome dele, as “figuras de Chladni”. Ele também foi um dos primeiros a defender que meteoritos vêm do espaço.</p>
+  <p>Em 1º de dezembro de 1913, o "Subte" de Buenos Aires abriu suas portas — o primeiro metrô do Hemisfério Sul e de toda a América Latina, décadas antes do de São Paulo (1974). Alguns vagões de madeira originais da Linha A circularam por quase um século.</p>
 </article>
 
 <h2>📖 Leitura longa</h2>
 <article>
-  <img src="https://images.aeonmedia.co/images/f49d55d6-2c70-4c36-a3b4-ae4115c075a3/sz-essay-gettyimages-120384594.jpg?width=1200&amp;quality=75&amp;format=auto" alt="Ilustração para o ensaio sobre Schopenhauer" loading="lazy">
-  <h3><a href="https://aeon.co/essays/reading-schopenhauers-the-world-as-will-and-representation" target="_blank" rel="noopener">Striving blind and raw</a></h3>
-  <p class="source">Aeon · David Bather Woods</p>
-  <p>A guided reading of Schopenhauer’s <em>The World as Will and Representation</em>, a book that took decades to find its readers. At its heart is a strange, bold idea: underneath everything there is a blind, restless urge to exist. Bather Woods walks through the book and what it means to see the world this way.</p>
-  <p class="why">Por que é legal: filosofia pesada, explicada com calma, para ler aos poucos durante a semana.</p>
+  <img src="https://www.quantamagazine.org/wp-content/uploads/2026/11/Qualia_PlatonicSpaces-crInbarKranz-Default.webp" alt="Ilustração sobre espaços platônicos">
+  <h3><a href="https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/" target="_blank" rel="noopener">Does behavior emerge from beyond the physical world?</a></h3>
+  <p class="source">Quanta Magazine · Natalie Wolchover</p>
+  <p>Biologist Michael Levin builds strange new life forms — "xenobots" made of frog cells that can self-replicate, "anthrobots" from human cells that help repair tissue — and they keep doing things nobody programmed. His bold explanation: their behaviors "ingress" from a kind of Platonic space of forms. Wolchover takes the idea seriously, gives the skeptics their say, and stays unconvinced — but enjoys the ride, and so will you.</p>
+  <p class="why">Why it's cool: a big, open question for a slow morning.</p>
 </article>
 
 <footer>
-  <p>Pronto, é isso por hoje ☕</p>
-  <a href="editions/2026-11-29.html">← Edição anterior (29 de novembro)</a>
+  Pronto, é isso por hoje ☕
+  <a href="editions/2026-11-30.html">← Edição anterior (30 de novembro)</a>
 </footer>
 
 </main>
