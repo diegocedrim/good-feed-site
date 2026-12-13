@@ -3,24 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Good Feed — 12 de dezembro de 2026</title>
+<title>Good Feed — 13 de dezembro de 2026</title>
 <style>
   :root {
-    --bg: #f8f3ea;
+    --bg: #faf6ef;
     --card: #fffdf8;
-    --text: #2b2620;
-    --muted: #7a6f62;
-    --accent: #a5582b;
-    --rule: #e6dccb;
+    --text: #2b2723;
+    --muted: #7a7066;
+    --accent: #b5652b;
+    --rule: #e8dfd2;
   }
   @media (prefers-color-scheme: dark) {
     :root {
-      --bg: #1c1915;
-      --card: #24201b;
-      --text: #ebe3d6;
-      --muted: #a89b8a;
-      --accent: #e0a070;
-      --rule: #3a332b;
+      --bg: #1c1a17;
+      --card: #24211d;
+      --text: #e9e3da;
+      --muted: #a59a8d;
+      --accent: #e0a36f;
+      --rule: #3a352f;
     }
   }
   * { box-sizing: border-box; }
@@ -29,183 +29,211 @@
     margin: 0;
     background: var(--bg);
     color: var(--text);
-    font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
-    font-size: 18px;
+    font-family: Georgia, "Iowan Old Style", "Palatino Linotype", Palatino, serif;
+    font-size: 19px;
     line-height: 1.65;
   }
-  .wrap { max-width: 680px; margin: 0 auto; padding: 48px 22px 64px; }
+  main { max-width: 680px; margin: 0 auto; padding: 48px 22px 64px; }
   header { text-align: center; margin-bottom: 48px; }
-  header h1 { font-size: 2.6rem; margin: 0; letter-spacing: -0.5px; font-weight: normal; }
-  header .date { color: var(--muted); font-style: italic; margin: 6px 0 14px; }
-  header .hello { margin: 0 auto; max-width: 30em; }
+  header h1 { font-size: 2.4em; font-weight: normal; letter-spacing: 0.02em; margin: 0 0 6px; }
+  header .date { color: var(--muted); font-style: italic; margin: 0 0 18px; }
+  header .greeting { margin: 0; }
+  section { margin: 0 0 44px; }
   h2 {
-    font-size: 1.3rem; font-weight: normal; margin: 56px 0 18px;
-    padding-bottom: 8px; border-bottom: 1px solid var(--rule);
+    font-size: 1.05em; font-weight: normal; text-transform: uppercase; letter-spacing: 0.12em;
+    color: var(--accent); border-bottom: 1px solid var(--rule); padding-bottom: 8px; margin: 0 0 24px;
   }
-  article {
-    background: var(--card); border: 1px solid var(--rule); border-radius: 10px;
-    padding: 20px 22px; margin: 0 0 22px;
-  }
-  article img {
-    display: block; width: 100%; height: auto; max-height: 340px; object-fit: cover;
-    border-radius: 6px; margin: 0 0 14px; background: var(--rule);
-  }
-  article h3 { font-size: 1.18rem; line-height: 1.35; margin: 0 0 4px; font-weight: bold; }
-  a { color: var(--accent); text-decoration: none; }
-  a:hover { text-decoration: underline; }
-  article h3 a { color: var(--text); }
-  article h3 a:hover { color: var(--accent); }
-  .src { font-size: 0.85rem; color: var(--muted); margin: 0 0 10px; font-variant: small-caps; letter-spacing: 0.3px; }
+  article { margin: 0 0 34px; }
+  article h3 { font-size: 1.22em; font-weight: normal; line-height: 1.35; margin: 0 0 4px; }
+  a { color: inherit; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+  a:hover { color: var(--accent); }
+  .source { color: var(--muted); font-size: 0.82em; font-style: italic; margin: 0 0 10px; }
   article p { margin: 0 0 10px; }
-  .why { font-size: 0.95rem; color: var(--muted); font-style: italic; margin: 0; }
-  footer { text-align: center; margin-top: 64px; padding-top: 28px; border-top: 1px solid var(--rule); color: var(--muted); }
+  .why { color: var(--muted); font-size: 0.92em; }
+  .why::before { content: "✨ "; }
+  figure { margin: 0 0 12px; }
+  img { display: block; width: 100%; height: auto; border-radius: 6px; background: var(--rule); }
+  figcaption { color: var(--muted); font-size: 0.85em; margin-top: 8px; font-style: italic; }
+  .block { background: var(--card); border: 1px solid var(--rule); border-radius: 8px; padding: 22px; }
+  footer { text-align: center; color: var(--muted); border-top: 1px solid var(--rule); padding-top: 28px; margin-top: 56px; }
   @media (max-width: 480px) {
-    body { font-size: 17px; }
-    .wrap { padding: 32px 16px 48px; }
-    header h1 { font-size: 2.1rem; }
-    article { padding: 16px; }
+    body { font-size: 17.5px; }
+    main { padding: 32px 16px 48px; }
+    header h1 { font-size: 2em; }
+    .block { padding: 16px; }
   }
 </style>
 </head>
 <body>
-<div class="wrap">
+<main>
 
 <header>
   <h1>Good Feed</h1>
-  <p class="date">sábado, 12 de dezembro de 2026</p>
-  <p class="hello">Bom dia, Diego, e bom sábado! Hoje tem chuva de meteoros chegando, a ave selvagem mais velha do mundo de volta para casa e um gari que ganhou uma corrida de uniforme. Sem pressa, o café é longo hoje.</p>
+  <p class="date">domingo, 13 de dezembro de 2026</p>
+  <p class="greeting">Bom domingo, Diego! Hoje à noite o céu dá um show de estrelas cadentes — pegue o café e comece devagar.</p>
 </header>
 
-<h2>🌌 Foto do dia</h2>
-<article>
-  <img src="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MSato_Phaethon-and-Geminids-v1.jpg?w=1590&amp;h=1077&amp;fit=clip" alt="Asteroid Phaethon as a short trail with Geminid meteors crossing the sky" loading="lazy">
-  <h3><a href="https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/" target="_blank" rel="noopener">Phaethon's Brood</a></h3>
-  <p class="src">NASA · Astronomy Picture of the Day · Mikiya Sato (Nippon Meteor Society)</p>
-  <p>Asteroid 3200 Phaethon appears as a tiny streak while two Geminid meteors flash past: the parent and its children in a single frame. The Geminids peak on the night of Dec 13/14, so look up this weekend.</p>
-</article>
+<section>
+  <h2>🌌 Foto do dia</h2>
+  <div class="block">
+    <figure>
+      <a href="https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/" target="_blank" rel="noopener"><img src="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GeminidsMagic2_Rosadzinski_6000.jpg?w=1242&amp;h=1280&amp;fit=clip" alt="Meteoros Geminídeas riscando o céu sobre os telescópios MAGIC em La Palma" loading="lazy"></a>
+      <figcaption>Geminid Meteors over MAGIC Telescopes — thousands of exposures from five nights stacked into one sky full of Geminids above the gamma-ray telescopes of La Palma. (NASA APOD · Marcin Rosadziński)</figcaption>
+    </figure>
+  </div>
+</section>
 
-<h2>🔬 Ciência &amp; Espaço</h2>
+<section>
+  <h2>🔬 Ciência &amp; Espaço</h2>
 
-<article>
-  <img src="https://super.abril.com.br/wp-content/uploads/2026/12/ME_regra-3-segundos_site.jpg" alt="Ilustração sobre a regra dos três segundos" loading="lazy">
-  <h3><a href="https://super.abril.com.br/mundo-estranho/respirar-abracar-acenar-e-verdade-que-fazemos-tudo-em-movimentos-de-tres-segundos/" target="_blank" rel="noopener">Respirar, abraçar, acenar: é verdade que fazemos tudo em movimentos de três segundos?</a></h3>
-  <p class="src">Superinteressante</p>
-  <p>Existe uma hipótese de que o cérebro organiza a experiência em “pacotes” de uns três segundos. A ideia vem do século 19: Wilhelm Wundt percebeu que as pessoas agrupavam batidas de metrônomo em uma só unidade, desde que o intervalo não passasse de uns 2,5 segundos. Em 1988, a antropóloga Margret Schleidt filmou gestos cotidianos em quatro culturas diferentes e encontrou a mesma duração se repetindo.</p>
-  <p class="why">Repare no próximo abraço: talvez ele dure exatamente um “presente”.</p>
-</article>
+  <article>
+    <figure><img src="https://super.abril.com.br/wp-content/uploads/2024/10/2210-chuva-de-meteoros-layout_site.jpg" alt="Chuva de meteoros" loading="lazy"></figure>
+    <h3><a href="https://super.abril.com.br/ciencia/chuva-de-meteoros-atingira-pico-na-madrugada-desta-segunda-14-saiba-como-observar/" target="_blank" rel="noopener">Chuva de meteoros atingirá pico na madrugada desta segunda (14); saiba como observar</a></h3>
+    <p class="source">Superinteressante</p>
+    <p>As Geminídeas chegam ao auge entre a noite deste domingo e a madrugada de segunda. Com a Lua crescente bem fininha se pondo cedo (entre 21h45 e 22h45 no Sudeste), o céu fica escuro até o amanhecer — dá para ver dezenas de meteoros por hora, a olho nu, em qualquer lugar com céu limpo.</p>
+    <p>Segundo o astrônomo Marcelo de Cicco, do projeto EXOSS, este é o melhor ano para as Geminídeas até 2028. Se o tempo não ajudar, a noite de segunda para terça ainda é uma boa segunda chance.</p>
+    <p class="why">Programa perfeito para hoje: só precisa de uma cadeira, um céu escuro e paciência.</p>
+  </article>
 
-<article>
-  <img src="https://th-thumbnailer.cdn-si-edu.com/aeNKxg6Ts5DuMVLDsx5v5HVcHwc=/420x240/filters:focal(3600x2400:3601x2401)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/13/ee/13ee4939-6bd7-4a8d-8ad6-c1256c9c3958/squid-brain.jpg" alt="A young squid" loading="lazy">
-  <h3><a href="https://www.smithsonianmag.com/smart-news/this-squids-brain-goes-through-an-explosive-growth-spurt-after-hatching-how-most-new-nerve-cells-come-from-a-different-organ-180990018/" target="_blank" rel="noopener">This Squid's Brain Goes Through an Explosive Growth Spurt After Hatching. How? Most New Nerve Cells Come From a Different Organ</a></h3>
-  <p class="src">Smithsonian Magazine</p>
-  <p>Baby squid grow their brains very fast, and researchers have now found part of the trick. In at least one species, most new neurons are made in an organ behind the eyes and then travel into the brain. Vertebrate brains don't work this way, and the finding helps explain how cephalopods get so clever so quickly.</p>
-  <p class="why">A brain that gets its neurons delivered from somewhere else.</p>
-</article>
+  <article>
+    <figure><img src="https://scx1.b-cdn.net/csz/news/800a/2026/light-can-be-tied-into.jpg" alt="Nó de luz" loading="lazy"></figure>
+    <h3><a href="https://phys.org/news/2026-12-bright-complex.html" target="_blank" rel="noopener">Light can be tied into bright, complex knots</a></h3>
+    <p class="source">Phys.org</p>
+    <p>Physicists at Zhejiang Normal University tied light into a bright trefoil knot — a loop that crosses itself three times — using a computer-generated hologram. Earlier "optical knots" were traced by dark or dim lines, which made them hard to see; this one is drawn by caustics, the same bright patterns that dance on the bottom of a swimming pool.</p>
+    <p>The same trick produced a 3D light spiral that worked as optical tweezers, trapping a single yeast cell and steering it along a chosen path.</p>
+    <p class="why">A knot made of nothing but light, bright enough to carry a cell around.</p>
+  </article>
 
-<article>
-  <h3><a href="https://www.sciencedaily.com/releases/2026/12/261209060238.htm" target="_blank" rel="noopener">Venus' scorching surface may be hiding evidence of a lost watery world</a></h3>
-  <p class="src">ScienceDaily</p>
-  <p>Researchers used a NASA chamber that recreates Venus's crushing heat and pressure to see what happens to water-bearing minerals there. The atmosphere turned them into new minerals that survive those conditions. If such minerals exist on Venus today, they could still hold traces of a time when our sister planet was wetter.</p>
-</article>
+  <article>
+    <h3><a href="https://www.sciencedaily.com/releases/2026/12/261213004704.htm" target="_blank" rel="noopener">Fossilized vomit reveals the secret lives of Jurassic sea monsters</a></h3>
+    <p class="source">ScienceDaily</p>
+    <p>Fossilized regurgitations — yes, ancient vomit — are giving paleontologists a rare look at how plesiosaurs behaved. The evidence suggests these long-necked marine reptiles hunted in deep water and then swam to the shallows near shore to bring up the hard, indigestible bits of their prey.</p>
+    <p class="why">Sometimes the best window into a lost world is the stuff nobody wanted to keep.</p>
+  </article>
+</section>
 
-<h2>🌱 Natureza &amp; Animais</h2>
+<section>
+  <h2>🌱 Natureza &amp; Animais</h2>
 
-<article>
-  <img src="https://scx1.b-cdn.net/csz/news/800a/2026/oldest-bird-returns-2.jpg" alt="Wisdom the Laysan albatross" loading="lazy">
-  <h3><a href="https://phys.org/news/2026-12-wisdom-believed-world-oldest-wild.html" target="_blank" rel="noopener">Wisdom, believed to be the world's oldest wild bird, spotted by biologist on Hawaiian island</a></h3>
-  <p class="src">Phys.org</p>
-  <p>Wisdom, a Laysan albatross first banded by scientists in the 1950s, was seen again this week at the far northern end of the Hawaiian islands. She has come back to the same nesting area for decades and has raised many chicks. Biologists are hoping she will lay another egg this season.</p>
-  <p class="why">She was already an adult when the first person walked on the Moon.</p>
-</article>
+  <article>
+    <figure><img src="https://scx1.b-cdn.net/csz/news/800a/2026/young-lake-sturgeon-in.jpg" alt="Jovem esturjão-de-lago" loading="lazy"></figure>
+    <h3><a href="https://phys.org/news/2026-12-remarkable-comeback-michigan-ancient-lake.html" target="_blank" rel="noopener">A remarkable comeback for Michigan's ancient lake sturgeon</a></h3>
+    <p class="source">Phys.org</p>
+    <p>In the late 1990s, Black Lake's population of lake sturgeon — an ancient, slow-growing giant of the Great Lakes — had dropped by about two-thirds in 20 years. Since then it has more than doubled, thanks to a university hatchery and volunteers who have practically ended poaching.</p>
+    <p>Hatchery-raised males have returned to spawn since 2018, the first hatchery female came back in 2025 at around 24 years old, and this autumn 600 youngsters were released into Hubbard Lake for the first time.</p>
+    <p class="why">Conservation on sturgeon time: patience measured in decades, and it's paying off.</p>
+  </article>
 
-<article>
-  <h3><a href="https://www.sciencedaily.com/releases/2026/12/261210215202.htm" target="_blank" rel="noopener">Shark-mounted cameras reveal the secret lives of the world's largest fish</a></h3>
-  <p class="src">ScienceDaily</p>
-  <p>Researchers attached cameras to whale sharks and found they feed in more ways than anyone expected, including at depths that had been overlooked. This flexibility may be how the biggest fish in the sea survives in oceans where food is patchy and scarce.</p>
-  <p class="why">A gentle giant's point of view, literally.</p>
-</article>
+  <article>
+    <figure><img src="https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/A-forest-in-Kaunas-Lithuania-credit-unsplash-e1796916476966.jpg" alt="Floresta na Lituânia" loading="lazy"></figure>
+    <h3><a href="https://www.goodnewsnetwork.org/countrys-few-remaining-old-growth-oak-forests-protected-from-logging-after-rapid-fundraiser/" target="_blank" rel="noopener">Country's Few Remaining Old-Growth Oak Forests Protected from Logging After Rapid Fundraiser</a></h3>
+    <p class="source">Good News Network</p>
+    <p>In just one month, 1,398 people and businesses chipped in €150,000 so a Lithuanian fund could buy the Balbieriškis forest, a patch of 130–140-year-old oaks that was facing the chainsaw. It's home to Ural owls, capercaillie and grey-headed woodpeckers.</p>
+    <p>Lithuania is a third forest, but only a sliver of it is truly old; in six years the Primeval Forests Fund has protected 49 plots this way.</p>
+  </article>
 
-<h2>🧑‍🤝‍🧑 Histórias Humanas</h2>
+  <article>
+    <figure><img src="https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/11095559/471087462_1142466224042093_3318422168217877150_n-768x512.jpg" alt="Tubarão em mercado de peixes" loading="lazy"></figure>
+    <h3><a href="https://news.mongabay.com/short-article/2026/12/finding-sharks-unknown-to-science-but-familiar-to-fishers-3/" target="_blank" rel="noopener">Finding sharks unknown to science but familiar to fishers</a></h3>
+    <p class="source">Mongabay</p>
+    <p>Marine biologist David Ebert discovers new shark species not on research vessels but in fish markets and landing sites. Over four decades he has built a worldwide network of fishers and local researchers who flag odd catches — once, a Sri Lankan fisherman promised a specimen by the next morning and delivered.</p>
+    <p>Of the roughly 550 known shark species, many still lack basic facts like lifespan. His advice to young scientists: find something nobody's working on.</p>
+    <p class="why">Proof that discovery often starts with listening to the people already there.</p>
+  </article>
+</section>
 
-<article>
-  <img src="https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/12/b88dd5d6-3c0b-4f15-990a-24d957c854e0.webp" alt="Gari Jeovany Pyettro correndo de uniforme" loading="lazy">
-  <h3><a href="https://www.sonoticiaboa.com.br/2026/12/12/gari-vence-corrida-usando-uniforme-de-trabalho-rio-preto" target="_blank" rel="noopener">Gari vence corrida usando uniforme de trabalho no interior de SP; vídeo</a></h3>
-  <p class="src">Só Notícia Boa</p>
-  <p>Jeovany Pyettro, gari de 30 anos, correu uma prova de 5 km em São José do Rio Preto com o uniforme laranja do trabalho e venceu, com 15min57s. Depois da vitória, passou a treinar com uma equipe de elite da cidade. O sonho agora é correr a São Silvestre.</p>
-  <p class="why">Talento não escolhe roupa.</p>
-</article>
+<section>
+  <h2>🧑‍🤝‍🧑 Histórias Humanas</h2>
 
-<article>
-  <img src="https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/12/Design-sem-nome-2026-12-11T135327.245.jpg" alt="Meninos entregam presentes à confeiteira Maria Stela" loading="lazy">
-  <h3><a href="https://www.sonoticiaboa.com.br/2026/12/11/meninos-levam-presentes-confeiteira-doces-graca" target="_blank" rel="noopener">Meninos levam presentes para confeiteira que sempre dá doces de graça a eles; vídeo</a></h3>
-  <p class="src">Só Notícia Boa</p>
-  <p>Em São Paulo, a confeiteira Maria Stela dá doces de graça a quatro meninos, três vezes por semana, com uma condição: eles não podem faltar à escola. Os garotos juntaram dinheiro e apareceram com chocolates para ela. O vídeo passou de 5 milhões de visualizações, e ela quer levar os quatro para fazer compras de Natal.</p>
-</article>
+  <article>
+    <figure><img src="https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/12/capa_snb_chinelos_1200x840.jpg" alt="Dois rapazes dividindo um par de chinelos" loading="lazy"></figure>
+    <h3><a href="https://www.sonoticiaboa.com.br/2026/12/12/jovem-amputado-pe-chinelo-desconhecido-perdeu-perna-oposta" target="_blank" rel="noopener">Jovem amputado doa pé de chinelo a desconhecido que perdeu a perna oposta à dele e eles se divertem; vídeo</a></h3>
+    <p class="source">Só Notícia Boa</p>
+    <p>Em um posto de gasolina no Recife, Allyson da Silva, de 26 anos, que perdeu parte da perna direita num acidente, comprou um par de chinelos e deu o pé esquerdo a um desconhecido que tinha perdido justamente a perna oposta. Por coincidência, os dois calçam o mesmo número.</p>
+    <p>O vídeo da cena, cheio de risadas, passou de 20 milhões de visualizações — e Allyson nem chegou a saber o nome do novo "sócio" de chinelo.</p>
+    <p class="why">Um par de chinelos, dois donos e muito bom humor pernambucano.</p>
+  </article>
 
-<article>
-  <img src="https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Breast-exam-mammogram-National-Cancer-Institute-0izFVmwJ5pw-unsplash.jpeg" alt="A doctor reviewing a mammogram" loading="lazy">
-  <h3><a href="https://www.goodnewsnetwork.org/instead-of-breast-cancer-surgery-tumors-can-be-frozen-phase-iii-trial-is-100-successful/" target="_blank" rel="noopener">Instead of Breast Cancer Surgery, Tumors Can be Frozen – Phase III Trial is 100% Successful</a></h3>
-  <p class="src">Good News Network</p>
-  <p>A randomized trial at 15 hospitals in Brazil compared surgery with cryoablation for early-stage breast cancer. Cryoablation freezes the tumor through a needle, under local anesthesia, and the patient goes home the same day. After about seven months of follow-up, none of the 79 women in the freezing group had a recurrence, and there were no serious complications. Five-year results will be the real test.</p>
-  <p class="why">Brazilian research that could make treatment much gentler.</p>
-</article>
+  <article>
+    <figure><img src="https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/blind-boy-running-track-by-Kedra-Winter-and-SWNS-cropped.jpeg" alt="Menino cego correndo com guia" loading="lazy"></figure>
+    <h3><a href="https://www.goodnewsnetwork.org/blind-boy-creates-first-track-records-for-8-yo-age-group/" target="_blank" rel="noopener">Blind Boy Creates First Track Records for 8-yo Age Group So Other Kids Could Set a Goal</a></h3>
+    <p class="source">Good News Network</p>
+    <p>Balthazar Winter, 8, from Kent in England, has just 2% of his visual field. Running with volunteer guides linked by a short rope, he set the first-ever records for visually impaired children his age at 400m, 800m, 1,500m and 2km — so that other kids would have a mark to chase.</p>
+    <p>A local athletics club has since offered him membership; his dream is the 2032 Paralympics.</p>
+  </article>
+</section>
 
-<h2>🛠️ Tecnologia, História &amp; Curiosidades</h2>
+<section>
+  <h2>🛠️ Tecnologia, História &amp; Curiosidades</h2>
 
-<article>
-  <img src="https://th-thumbnailer.cdn-si-edu.com/zn7vb6hjb4wviCS-WH2FmnpoJ74=/420x240/filters:focal(2696x1797:2697x1798)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/cc/bf/ccbfa0d4-1656-4039-b7e2-f646927957d8/gettyimages-2305432368.jpg" alt="Hagia Sophia in Istanbul" loading="lazy">
-  <h3><a href="https://www.smithsonianmag.com/smart-news/rumors-of-tunnels-under-hagia-sophia-circulated-for-centuries-archaeologists-are-uncovering-a-sprawling-subterranean-network-180990021/" target="_blank" rel="noopener">Rumors of Tunnels Under Hagia Sophia Circulated for Centuries. Archaeologists Are Uncovering a Sprawling Subterranean Network</a></h3>
-  <p class="src">Smithsonian Magazine</p>
-  <p>For centuries people in Istanbul whispered about secret passages beneath the 1,500-year-old Hagia Sophia. The legend turns out to have some truth: archaeologists have so far cleared six chambers and nine tunnels under the building. Some passages may even be older than the church itself.</p>
-  <p class="why">A city legend that turned out to be real.</p>
-</article>
+  <article>
+    <figure><img src="https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/12/Design-sem-nome-2026-12-13T111245.779.jpg" alt="Bondinho do Pão de Açúcar" loading="lazy"></figure>
+    <h3><a href="https://www.sonoticiaboa.com.br/2026/12/13/bondinho-pao-de-acucar-melhor-teleferico-do-mundo" target="_blank" rel="noopener">Bondinho do Pão de Açúcar é eleito o melhor teleférico do mundo; veja preços de ingressos</a></h3>
+    <p class="source">Só Notícia Boa</p>
+    <p>Aos 114 anos, o Bondinho do Pão de Açúcar levou o título de melhor teleférico do mundo no World Travel Awards 2026, superando concorrentes do Vietnã, da África do Sul e da Armênia.</p>
+    <p>É a primeira atração das Américas a vencer a categoria — nada mal para um bondinho inaugurado em 1912.</p>
+  </article>
 
-<article>
-  <img src="https://img.atlasobscura.com/SGV6k8QB6gcuhYsdqjWPFZ0k1rbj-jIe-JBivngiOqQ/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy84Y2Ez/NTg1Mi1lNzkyLTQ2/ZjctYTdlZi1iOGY5/M2Y3YzkzNTUyMTYw/YTY1MThiYTRkYmVk/MjFfbGFuZS0xNjAw/LmpwZw.jpg" alt="Conveyor belt of small soba bowls at Kurukuru Wanko" loading="lazy">
-  <h3><a href="https://www.atlasobscura.com/places/kurukuru-wanko" target="_blank" rel="noopener">Kurukuru Wanko</a></h3>
-  <p class="src">Atlas Obscura</p>
-  <p>Wanko soba is a tradition from northern Japan: tiny one-bite bowls of noodles, refilled until you give up. This Tokyo restaurant opened in 2022 and serves them on a conveyor belt. Diners get 40 minutes. The average is around 125 bowls, and the house record is 925.</p>
-  <p class="why">All-you-can-eat as a sport, one tiny bowl at a time.</p>
-</article>
+  <article>
+    <figure><img src="https://img.atlasobscura.com/ENFfQcqaXOaF51ESgEqo8_pDB5LjZYyTE3WElnEirF8/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9mOWZj/ZGJkZC0xOGIzLTQ5/MDEtYmE3NC00ZTM0/N2FlYmRiZTI5ODY0/OTllN2EzNTBlMWU1/NzZfMzJkZGQ5MTAt/YTBmMS00ZmZjLWJm/NzItM2FhNzZkM2Y0/NjJmLmpwZw.jpg" alt="Árvores-de-josué no Tikaboo Valley" loading="lazy"></figure>
+    <h3><a href="https://www.atlasobscura.com/places/tikaboo-valley" target="_blank" rel="noopener">Tikaboo Valley</a></h3>
+    <p class="source">Atlas Obscura</p>
+    <p>This quiet valley in southern Nevada is the only place on Earth where eastern and western Joshua trees grow side by side — each with its own species of yucca moth, the only insect that can pollinate it. Botanists have even found signs of hybrids where the two partnerships cross.</p>
+    <p class="why">A desert love story with two trees, two moths and a little cheating.</p>
+  </article>
 
-<h2>🎨 Arte &amp; Design</h2>
+  <article>
+    <figure><img src="https://th-thumbnailer.cdn-si-edu.com/JsrUeFGaapygM9Zjtq2kPGPRfq4=/420x240/filters:focal(640x424:641x425)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/06/bf/06bf7500-2422-4f8c-9384-20ee78c41ef3/1280px-poste_de_montage_de_microfilms_338-4-004.jpg" alt="Estação de leitura de microfilme" loading="lazy"></figure>
+    <h3><a href="https://www.smithsonianmag.com/smart-news/the-records-of-the-world-went-digital-but-in-the-age-of-cyberattacks-and-deepfakes-one-camera-company-is-manifesting-a-microfilm-revival-180990024/" target="_blank" rel="noopener">The Records of the World Went Digital. But One Camera Company Is Manifesting a Microfilm Revival</a></h3>
+    <p class="source">Smithsonian Magazine</p>
+    <p>Kodak is bringing back the microfilm it stopped making three years ago. The pitch is beautifully old-fashioned: properly stored, the film can last around 500 years — an appealing promise at a time when digital records look increasingly fragile.</p>
+    <p class="why">Sometimes the most future-proof technology is the one from your grandparents' library.</p>
+  </article>
+</section>
 
-<article>
-  <img src="https://www.thisiscolossal.com/wp-content/uploads/2026/12/keith-9.jpeg" alt="Painting of an animal over a vintage star chart by Christina Keith" loading="lazy">
-  <h3><a href="https://www.thisiscolossal.com/2026/12/christina-keith-ancestral-inheritance-paintings/" target="_blank" rel="noopener">Christina Keith's 'Ancestral Inheritance' Superimposes Vivid Portraits Atop Astral Maps</a></h3>
-  <p class="src">Colossal</p>
-  <p>Minneapolis artist Christina Keith transfers vintage star charts onto birch panels, then paints detailed animals over them: a lynx, a brown bear, a peacock. The animals seem to step out of the constellations, as if they were the old figures in the sky brought back to life.</p>
-  <p class="why">It goes nicely with tonight's meteors.</p>
-</article>
+<section>
+  <h2>🎨 Arte &amp; Design</h2>
 
-<article>
-  <img src="https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/12/so-noticia-boa-site-800x560-86.png" alt="Foto engraçada de animal premiada no Comedy Wildlife 2026" loading="lazy">
-  <h3><a href="https://www.sonoticiaboa.com.br/2026/12/11/fotos-mais-engracadas-animais-2026" target="_blank" rel="noopener">Concurso elege as fotos mais engraçadas dos animais de 2026; tem brasileira</a></h3>
-  <p class="src">Só Notícia Boa</p>
-  <p>Saíram os vencedores do Nikon Comedy Wildlife Awards 2026, o concurso que celebra os flagrantes mais desajeitados e cômicos da vida selvagem. O Brasil marcou presença: um jacaré do Pantanal venceu uma das categorias, e uma fotógrafa brasileira recebeu menção honrosa.</p>
-  <p class="why">Impossível ver sem sorrir.</p>
-</article>
+  <article>
+    <figure><img src="https://www.thisiscolossal.com/wp-content/uploads/2026/12/ornamental-2-1.jpg" alt="Pequenas obras de arte em formato de enfeite" loading="lazy"></figure>
+    <h3><a href="https://www.thisiscolossal.com/2026/12/ornamental-ornament-exhibition-fundraiser/" target="_blank" rel="noopener">200 Artists Raise Funds for Food and Housing Security in 'Ornamental'</a></h3>
+    <p class="source">Colossal</p>
+    <p>For the holidays, curator Chris Mansour invited 200 artists to make tiny, ornament-sized works, shown in New York and at the Bridgehampton Museum. Every piece costs the same $125, and the proceeds go to groups fighting hunger and housing insecurity.</p>
+    <p class="why">A whole Christmas tree's worth of original art, at a price anyone can hang.</p>
+  </article>
 
-<h2>📜 Neste dia</h2>
-<article>
-  <h3><a href="https://pt.wikipedia.org/wiki/Guglielmo_Marconi" target="_blank" rel="noopener">12 de dezembro de 1901: o rádio atravessa o Atlântico</a></h3>
-  <p class="src">Wikipédia</p>
-  <p>Em Signal Hill, St. John's, no Canadá, Guglielmo Marconi segurou um fone de ouvido ligado a uma antena erguida por uma pipa e ouviu três pontinhos fracos: a letra “S” em código Morse, enviada da Cornualha, na Inglaterra, a mais de 3.000 km. Muitos cientistas achavam impossível, porque a curvatura da Terra deveria bloquear o sinal. Foi o começo das comunicações sem fio entre continentes.</p>
-</article>
+  <article>
+    <figure><img src="https://th-thumbnailer.cdn-si-edu.com/ma6HgjSj6eeAObrPI9HTk4sJOjU=/420x240/filters:focal(1024x683:1025x684)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/89/ce/89ce57ae-842a-44b7-aa55-b8faee9bf1f3/893113e8-c06a-4b17-b8c3-c9cb1064852a.jpeg" alt="Galeria egípcia do Penn Museum" loading="lazy"></figure>
+    <h3><a href="https://www.smithsonianmag.com/smart-news/philadelphia-penn-museum-overhauls-its-ancient-egyptian-gallery-to-humanize-the-ancient-egyptians-pharaohs-and-fishermen-alike-180990022/" target="_blank" rel="noopener">Philadelphia's Penn Museum Overhauls Its Ancient Egyptian Gallery to 'Humanize the Ancient Egyptians'</a></h3>
+    <p class="source">Smithsonian Magazine</p>
+    <p>The Penn Museum has rebuilt its Egypt gallery around a 4,300-year-old tomb, shifting the spotlight from pharaohs alone to the everyday lives and relationships of ordinary people — fishermen included.</p>
+    <p class="why">Less gold-mask spectacle, more "these were people a lot like us".</p>
+  </article>
+</section>
 
-<h2>📖 Leitura longa</h2>
-<article>
-  <h3><a href="https://www.positive.news/society/education/how-to-think-long-term-in-a-short-term-world/" target="_blank" rel="noopener">How to think long term in a short-term world</a></h3>
-  <p class="src">Positive News</p>
-  <p>Our lives run on notifications and quarterly deadlines, but some people have always planned for a future they won't see. The piece gathers examples, from Indigenous traditions that weigh decisions against generations to come to modern experiments that give ordinary citizens time to think together about the long run. A calm read about patience as a skill you can practice.</p>
-  <p class="why">A good pace for a Saturday.</p>
-</article>
+<section>
+  <h2>📜 Neste dia</h2>
+  <div class="block">
+    <p><strong>13 de dezembro de 1912</strong> — Nasce em Exu, no sertão de Pernambuco, <a href="https://pt.wikipedia.org/wiki/Luiz_Gonzaga" target="_blank" rel="noopener">Luiz Gonzaga</a>, o Rei do Baião. Com a sanfona, o chapéu de couro e canções como "Asa Branca", ele levou o Nordeste para o Brasil inteiro — e é por causa dele que hoje se comemora o Dia Nacional do Forró. Bom dia para ouvir um xote com o café.</p>
+  </div>
+</section>
+
+<section>
+  <h2>📖 Leitura longa</h2>
+  <div class="block">
+    <figure><img src="https://super.abril.com.br/wp-content/uploads/2026/12/SI_hipopotamos-atravessaram-oceano_site-CAPA.jpg" alt="Hipopótamos" loading="lazy"></figure>
+    <h3 style="font-weight:normal;font-size:1.22em;margin:0 0 4px;"><a href="https://super.abril.com.br/ciencia/o-misterio-dos-hipopotamos-como-teriam-chegado-ate-madagascar/" target="_blank" rel="noopener">O mistério dos hipopótamos: como teriam chegado até Madagascar?</a></h3>
+    <p class="source">Superinteressante</p>
+    <p>Madagascar fica a 415 km da costa africana e, ainda assim, já abrigou hipopótamos. DNA antigo mostra que eles eram parentes próximos do hipopótamo-comum e descendem de uma única colonização, entre 4,2 milhões e 1 milhão de anos atrás.</p>
+    <p>A reportagem parte de Darwin e das regras da vida em ilhas para investigar a grande pergunta: como um animal que nem nada direito atravessou um braço de oceano? Ótima para ler sem pressa.</p>
+  </div>
+</section>
 
 <footer>
-  Pronto, é isso por hoje ☕
-  <a href="editions/2026-12-11.html">← Edição anterior (11 de dezembro)</a>
+  <p>Pronto, é isso por hoje ☕</p>
+  <a href="editions/2026-12-12.html">← Edição anterior (12 de dezembro)</a>
 </footer>
 
-</div>
+</main>
 </body>
 </html>
