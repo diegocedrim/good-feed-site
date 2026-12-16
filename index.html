@@ -3,24 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Good Feed — 15 de dezembro de 2026</title>
+<title>Good Feed — 16 de dezembro de 2026</title>
 <style>
   :root {
     --bg: #faf6ef;
     --card: #fffdf8;
     --text: #2b2723;
-    --muted: #7a7066;
-    --accent: #b5652b;
-    --rule: #e8dfd2;
+    --muted: #7a7065;
+    --accent: #a0522d;
+    --line: #e8dfd2;
+    --why: #f3ece0;
   }
   @media (prefers-color-scheme: dark) {
     :root {
       --bg: #1c1a17;
       --card: #24211d;
-      --text: #e9e3da;
-      --muted: #a59a8d;
-      --accent: #e0a36f;
-      --rule: #3a352f;
+      --text: #e9e3d9;
+      --muted: #a59b8e;
+      --accent: #e0a77f;
+      --line: #3a352f;
+      --why: #2d2924;
     }
   }
   * { box-sizing: border-box; }
@@ -33,208 +35,222 @@
     font-size: 19px;
     line-height: 1.65;
   }
-  main { max-width: 680px; margin: 0 auto; padding: 48px 22px 64px; }
+  .wrap { max-width: 680px; margin: 0 auto; padding: 48px 22px 64px; }
   header { text-align: center; margin-bottom: 48px; }
-  header h1 { font-size: 2.4em; font-weight: normal; letter-spacing: 0.02em; margin: 0 0 6px; }
-  header .date { color: var(--muted); font-style: italic; margin: 0 0 18px; }
-  header .greeting { margin: 0; }
-  section { margin: 0 0 44px; }
+  header h1 { font-size: 2.4em; margin: 0; letter-spacing: 0.02em; font-weight: normal; }
+  header .date { color: var(--muted); font-style: italic; margin: 6px 0 14px; }
+  header .hello { margin: 0 auto; max-width: 520px; }
   h2 {
-    font-size: 1.05em; font-weight: normal; text-transform: uppercase; letter-spacing: 0.12em;
-    color: var(--accent); border-bottom: 1px solid var(--rule); padding-bottom: 8px; margin: 0 0 24px;
+    font-size: 1.05em;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--accent);
+    font-weight: normal;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 8px;
+    margin: 56px 0 24px;
   }
-  article { margin: 0 0 34px; }
-  h3 { font-size: 1.22em; font-weight: normal; line-height: 1.35; margin: 0 0 4px; }
-  a { color: inherit; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+  article { margin: 0 0 40px; }
+  article img, figure img {
+    width: 100%;
+    height: auto;
+    max-height: 380px;
+    object-fit: cover;
+    border-radius: 6px;
+    display: block;
+    margin-bottom: 14px;
+    background: var(--line);
+  }
+  article h3 { font-size: 1.25em; line-height: 1.3; margin: 0 0 4px; font-weight: normal; }
+  a { color: var(--text); text-decoration-color: var(--accent); text-underline-offset: 3px; }
   a:hover { color: var(--accent); }
-  .source { color: var(--muted); font-size: 0.82em; font-style: italic; margin: 0 0 10px; }
-  article p, .block p { margin: 0 0 10px; }
-  .why { color: var(--muted); font-size: 0.92em; }
-  .why::before { content: "✨ "; }
-  figure { margin: 0 0 12px; }
-  img { display: block; width: 100%; height: auto; border-radius: 6px; background: var(--rule); }
-  figcaption { color: var(--muted); font-size: 0.85em; margin-top: 8px; font-style: italic; }
-  .block { background: var(--card); border: 1px solid var(--rule); border-radius: 8px; padding: 22px; }
-  footer { text-align: center; color: var(--muted); border-top: 1px solid var(--rule); padding-top: 28px; margin-top: 56px; }
+  .src { color: var(--muted); font-size: 0.82em; margin: 0 0 10px; font-style: italic; }
+  article p { margin: 0 0 10px; }
+  .why {
+    background: var(--why);
+    border-left: 3px solid var(--accent);
+    padding: 8px 14px;
+    font-size: 0.9em;
+    border-radius: 0 4px 4px 0;
+  }
+  figure { margin: 0 0 16px; }
+  figure img { max-height: 520px; object-fit: cover; }
+  figcaption { color: var(--muted); font-size: 0.9em; font-style: italic; }
+  .box {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 18px 20px;
+  }
+  footer {
+    margin-top: 72px;
+    padding-top: 24px;
+    border-top: 1px solid var(--line);
+    text-align: center;
+    color: var(--muted);
+    font-size: 1.05em;
+  }
   @media (max-width: 480px) {
     body { font-size: 17.5px; }
-    main { padding: 32px 16px 48px; }
+    .wrap { padding: 32px 16px 48px; }
     header h1 { font-size: 2em; }
-    .block { padding: 16px; }
   }
 </style>
 </head>
 <body>
-<main>
+<div class="wrap">
 
 <header>
   <h1>Good Feed</h1>
-  <p class="date">terça-feira, 15 de dezembro de 2026</p>
-  <p class="greeting">Bom dia, Diego! Hoje tem escorpião do tamanho de uma mesa, árvore de Natal de uma molécula só e uma balconista que canta como anjo. Pega o café.</p>
+  <p class="date">quarta-feira, 16 de dezembro de 2026</p>
+  <p class="hello">Bom dia, Diego! Pega o café: hoje tem caramujo cabeludo, sagui que espera a vez de falar e uma nebulosa em forma de águia.</p>
 </header>
 
-<section>
-  <h2>🌌 Foto do dia</h2>
-  <div class="block">
-    <figure>
-      <a href="https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/" target="_blank" rel="noopener"><img src="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/2026-05-16-28_Sequence.jpgHighRes_low1.jpg" alt="O Sol em luz de hidrogênio, com filamentos escuros esticados pela rotação" loading="lazy"></a>
-      <figcaption>Filaments on the Rotating Sun — twelve days of the Sun in hydrogen light, stacked into one image: dark plasma filaments get stretched because the equator spins faster than the poles, turning our star into a fuzzy tennis ball. (NASA APOD · Alessandro Ravagnin)</figcaption>
-    </figure>
-  </div>
-</section>
+<h2>🌌 Foto do dia</h2>
+<figure>
+  <a href="https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/" target="_blank" rel="noopener"><img src="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/11499.png?w=2042&amp;h=2048&amp;fit=clip" alt="LBN 777, a Nebulosa Bebê Águia"></a>
+  <figcaption>LBN 777, a “Nebulosa Bebê Águia”: poeira na Nuvem Molecular de Touro que brilha só por refletir a luz das estrelas próximas. (Foto: Nicola Bugin / APOD)</figcaption>
+</figure>
 
-<section>
-  <h2>🔬 Ciência &amp; Espaço</h2>
+<h2>🔬 Ciência &amp; Espaço</h2>
 
-  <article>
-    <h3><a href="https://www.sciencedaily.com/releases/2026/12/261214203434.htm" target="_blank" rel="noopener">A scorpion the size of a coffee table roamed Earth before trees existed</a></h3>
-    <p class="source">ScienceDaily</p>
-    <p>About 415 million years ago, long before the first forests, a scorpion roughly a meter long was crawling around — and researchers have now confirmed it as the largest scorpion ever known, settling a fossil puzzle that had lasted more than 150 years. It may have moved between water and land, and its size raises fresh questions about what allowed ancient animals to grow so big.</p>
-    <p class="why">A world with no trees yet, but already a scorpion you could put a lamp on.</p>
-  </article>
+<article>
+  <img src="https://th-thumbnailer.cdn-si-edu.com/wbDntqnUOFyKAcb0U3VSEADeudk=/420x240/filters:focal(1674x941:1675x942)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/9c/66/9c66cbb0-02d3-4152-9eea-5bbea4be0834/screenshot_2026-12-15_at_124411.png" alt="" loading="lazy">
+  <h3><a href="https://www.smithsonianmag.com/smart-news/nasa-probe-detects-a-never-before-seen-structure-at-the-edge-of-the-suns-protective-bubble-along-with-other-odd-features-180990057/" target="_blank" rel="noopener">NASA Probe Detects a Never-Before-Seen Structure at the Edge of the Sun’s Protective Bubble</a></h3>
+  <p class="src">Smithsonian Magazine</p>
+  <p>Six months into its mission, NASA’s IMAP spacecraft has mapped the heliosphere — the bubble of solar wind that wraps our whole solar system — in new detail. Among the surprises is a scalloped, filament-like structure at its outer edge that may rise and fall with the Sun’s 11-year cycle. The data also hint that our solar system is sailing right along the boundary between two interstellar clouds.</p>
+  <p class="why">Why it’s cool: we are still drawing the first real map of our own cosmic neighborhood’s outer wall.</p>
+</article>
 
-  <article>
-    <figure><img src="https://super.abril.com.br/wp-content/uploads/2026/12/SI_menor-arvore-de-natal_site-CAPA.jpg" alt="Imagem de microscópio da molécula em forma de árvore de Natal" loading="lazy"></figure>
-    <h3><a href="https://super.abril.com.br/ciencia/menor-arvore-de-natal-do-mundo-e-50-mil-vezes-mais-fina-que-um-fio-de-cabelo/" target="_blank" rel="noopener">Menor árvore de Natal do mundo é 50 mil vezes mais fina que um fio de cabelo</a></h3>
-    <p class="source">Superinteressante</p>
-    <p>Cientistas do Laboratório Ibérico Internacional de Nanotecnologia montaram a "Christmascene": uma árvore de Natal feita de uma única molécula, com 39 átomos de carbono e 17 de hidrogênio e só 1,3 nanômetro de altura. A ideia nasceu de um cartão de Natal do ano passado com um pinheiro desenhado em nanografeno — e neste ano eles resolveram construir o desenho de verdade. Só dá para vê-la com um microscópio de força atômica.</p>
-    <p class="why">Um cartão de Natal que virou química de verdade.</p>
-  </article>
+<article>
+  <img src="https://www.sciencedaily.com/images/1920/archaeospirostoma-flinti-and-keith-flint.webp" alt="" loading="lazy">
+  <h3><a href="https://www.sciencedaily.com/releases/2026/12/261210215153.htm" target="_blank" rel="noopener">This bizarre snail has been rocking the same hairdo for 99 million years</a></h3>
+  <p class="src">ScienceDaily</p>
+  <p>A tiny land snail trapped in 99-million-year-old Burmese amber has been named <em>Archaeospirostoma flinti</em> — after Keith Flint of The Prodigy, because the hair-like fringes on its shell look a lot like his famous spiky style. Micro-CT scans by a Hungarian–Chinese team revealed a cone-shaped “trapdoor” the snail used to seal its shell, unlike anything else known in its family from that amber. Nobody is quite sure yet what the odd shape was for.</p>
+  <p class="why">Why it’s cool: a Cretaceous punk, frozen mid-pose since the age of dinosaurs.</p>
+</article>
 
-  <article>
-    <h3><a href="https://phys.org/news/2026-12-stone-amino-acids-titan.html" target="_blank" rel="noopener">Stepping stone to amino acids discovered on Titan</a></h3>
-    <p class="source">Phys.org</p>
-    <p>Using the ALMA radio telescopes in Chile, astronomers detected methanimine in the atmosphere of Saturn's moon Titan for the first time. The molecule is a building block on the chemical road toward amino acids, which supports the idea that Titan's hazy sky works as a natural factory for life-relevant organic compounds.</p>
-    <p class="why">An orange, frozen moon quietly doing prebiotic chemistry a billion kilometers away.</p>
-  </article>
-</section>
+<h2>🌱 Natureza &amp; Animais</h2>
 
-<section>
-  <h2>🌱 Natureza &amp; Animais</h2>
+<article>
+  <img src="https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/15201620/RS206473_brazil_155840-1200x800.jpg" alt="" loading="lazy">
+  <h3><a href="https://news.mongabay.com/2026/12/marmosets-take-turns-when-communicating-just-like-humans/" target="_blank" rel="noopener">Marmosets take turns when communicating, just like humans</a></h3>
+  <p class="src">Mongabay</p>
+  <p>Researchers spent weeks recording wild common marmosets at a field station in Paraíba, in Brazil’s Northeast, and found the little primates politely wait their turn when calling back and forth. They pause about 1.3 seconds for a reply — roughly a second slower than we do — and will repeat a call if nobody answers. Curiously, “conversations” with neighboring groups lasted longer than chats within the family, perhaps because groupmates can also read each other’s gestures.</p>
+  <p class="why">Why it’s cool: the etiquette of conversation may be much older than words.</p>
+</article>
 
-  <article>
-    <figure><img src="https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/11173159/banner_rio_pink_reefs-768x512.jpg" alt="Fundo do mar rosado coberto de rodolitos" loading="lazy"></figure>
-    <h3><a href="https://news.mongabay.com/2026/12/rios-pink-amazon-fishermen-and-a-biologist-team-up-to-document-a-hidden-reef/" target="_blank" rel="noopener">Rio's 'pink Amazon': Fishermen and a biologist team up to document a hidden reef</a></h3>
-    <p class="source">Mongabay</p>
-    <p>Just off Rio de Janeiro's Cagarras Islands, biologist Ricardo Gomes found two rhodolith beds — stretches of seafloor carpeted with pinkish, rock-like calcareous algae that shelter a lot of marine life. Local fishers had known the spot for ages and even had a name for it, "Cangulândia"; now they're helping science map it.</p>
-    <p class="why">A pink reef hiding in plain sight, a short boat ride from Ipanema.</p>
-  </article>
+<article>
+  <img src="https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/16092454/Mongabay_Thumbnail_Free_Featured-338x512.jpg" alt="" loading="lazy" style="max-height:300px;object-position:center 30%;">
+  <h3><a href="https://news.mongabay.com/short-article/2026/12/how-to-teach-a-macaw-to-fly-free/" target="_blank" rel="noopener">How to teach a macaw to fly free</a></h3>
+  <p class="src">Mongabay</p>
+  <p>Brazilian researchers are giving captive-born parrots free-flight training from a young age, so that before release they have already practiced navigating, finding food and recognizing predators. The results are striking: every bird in the first released group was still alive two years later. The team is now trying the method with smaller, more vulnerable parrot species.</p>
+  <p class="why">Why it’s cool: 100% survival is almost unheard of in bird reintroductions.</p>
+</article>
 
-  <article>
-    <figure><img src="https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/14192111/Picture1-768x512.jpg" alt="Urubu-rei" loading="lazy"></figure>
-    <h3><a href="https://news.mongabay.com/2026/12/dna-swabs-reveal-vultures-mysterious-eating-habits-and-whales-are-on-the-menu/" target="_blank" rel="noopener">DNA swabs reveal vultures' mysterious eating habits, and whales are on the menu</a></h3>
-    <p class="source">Mongabay</p>
-    <p>Researchers gently swabbed 45 wild king vultures and greater yellow-headed vultures in Costa Rica and Peru and read the DNA left behind by their meals. They found traces of 86 animal species — from primates and wild cats to two kinds of cetaceans — showing how widely these forest cleaners roam and what they quietly recycle.</p>
-    <p class="why">A cotton swab turned into a menu for one of nature's cleanup crews.</p>
-  </article>
+<article>
+  <img src="https://super.abril.com.br/wp-content/uploads/2026/12/lagarto-tropidurus-psammonastes-termometro-experimento.jpg" alt="" loading="lazy">
+  <h3><a href="https://super.abril.com.br/ciencia/febre-de-proposito-sapos-e-lagartos-buscam-se-aquecer-quando-ficam-doentes/" target="_blank" rel="noopener">Febre de propósito? Sapos e lagartos buscam se aquecer quando ficam doentes</a></h3>
+  <p class="src">Superinteressante</p>
+  <p>Pesquisadores da USP explicam a “febre comportamental”: como sapos e lagartos não produzem o próprio calor, quando ficam doentes eles vão atrás dele — procurando sol, pedras quentes ou água mais morna. É o equivalente, no mundo dos animais de sangue frio, ao nosso corpo elevando a temperatura para combater uma infecção. O texto, escrito pelos próprios cientistas, mostra os experimentos com lagartos e termômetros.</p>
+  <p class="why">Por que é legal: um lagarto resfriado, no fundo, só quer um cobertor — no caso, uma pedra ao sol.</p>
+</article>
 
-  <article>
-    <figure><img src="https://th-thumbnailer.cdn-si-edu.com/x9RgT7kWmyokDxCzo0kUlS7QBdI=/420x240/filters:focal(1000x571:1001x572)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/c0/5f/c05f9374-7dfe-42dc-b1ef-93188af5fdd2/fit-check-how-the-carrier-snail-carefully-dresses-itself-xenop-c50cbaa29076cbe5bee76ae0a85b36ca.jpg" alt="Caracol carregador com conchas presas à sua concha" loading="lazy"></figure>
-    <h3><a href="https://www.smithsonianmag.com/smart-news/these-deep-sea-snails-decorate-their-shells-and-theyre-very-picky-about-their-accessories-study-suggests-180990016/" target="_blank" rel="noopener">These Deep-Sea Snails Decorate Their Shells—and They're Very Picky About Their Accessories</a></h3>
-    <p class="source">Smithsonian Magazine</p>
-    <p>Carrier snails glue bits of shell and stone onto their own shells, and a new study finds they choose those pieces carefully — the process of attaching them can take up to ten hours. Different species even seem to have their own decorating styles.</p>
-    <p class="why">Ten hours on one accessory: the snail is a perfectionist.</p>
-  </article>
-</section>
+<h2>🧑‍🤝‍🧑 Histórias Humanas</h2>
 
-<section>
-  <h2>🧑‍🤝‍🧑 Histórias Humanas</h2>
+<article>
+  <img src="https://super.abril.com.br/wp-content/uploads/2026/12/joao-do-clima-ativista-belem.jpg" alt="" loading="lazy">
+  <h3><a href="https://super.abril.com.br/sociedade/da-periferia-de-belem-ativista-de-17-anos-lidera-debates-sobre-clima/" target="_blank" rel="noopener">Da periferia de Belém, ativista de 17 anos lidera debates sobre clima</a></h3>
+  <p class="src">Superinteressante (via Agência Brasil)</p>
+  <p>João Victor da Costa da Silva — o “João do Clima” — cresceu na Ilha de Caratateua, em Belém, e começou cedo: junto com a tia, organizou uma mobilização para tirar um lixão gigante da frente de casa. Hoje, aos 17 anos, é conselheiro jovem do Unicef Brasil e participa de fóruns climáticos pelo mundo. Ele dá o crédito à escola pública, onde aprendeu a entender os problemas ambientais do lugar onde vive.</p>
+  <p class="why">Por que é legal: um lembrete de que grandes mudanças costumam começar na rua de casa.</p>
+</article>
 
-  <article>
-    <figure><img src="https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/12/Design-sem-nome-2026-12-14T083531.145.jpg" alt="Nívia Maria cantando" loading="lazy"></figure>
-    <h3><a href="https://www.sonoticiaboa.com.br/2026/12/14/balconista-padaria-voz-angelical-ney-matogrosso" target="_blank" rel="noopener">Quem é a balconista de padaria com voz angelical que encantou Ney Matogrosso e Zeca Veloso</a></h3>
-    <p class="source">Só Notícia Boa</p>
-    <p>Nívia Maria, de 24 anos, trabalha no balcão de uma padaria numa comunidade de Belo Horizonte e grava vídeos cantando em casa, só com o celular. As gravações chegaram longe: Ney Matogrosso, Zeca Veloso e Gloria Groove deixaram elogios.</p>
-    <p class="why">Pão de manhã, música à noite — e o Ney ouvindo.</p>
-  </article>
+<article>
+  <img src="https://jornal.usp.br/wp-content/uploads/2026/12/20261215_colagem.jpg" alt="" loading="lazy">
+  <h3><a href="https://jornal.usp.br/diversidade/inct-conta-historias-de-autoconstrucao-com-relatos-de-quem-bateu-a-propria-laje/" target="_blank" rel="noopener">INCT conta histórias de autoconstrução com relatos de quem bateu a própria laje</a></h3>
+  <p class="src">Jornal da USP</p>
+  <p>Três cadernos gratuitos, organizados por professores da FAU-USP, contam a história de bairros da Grande São Paulo construídos pelos próprios moradores — com depoimentos, fotos, desenhos e documentos. Em lugares como o Jardim da União (Grajaú) e o Jardim Gazuza (Diadema), foram os vizinhos que fizeram drenagem, calçamento e até postes de luz. Um detalhe ótimo: uma luminária de rua improvisada com uma antena parabólica fazendo as vezes de difusor.</p>
+  <p class="why">Por que é legal: dá nome e rosto a quem literalmente construiu boa parte das nossas cidades.</p>
+</article>
 
-  <article>
-    <figure><img src="https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/12/ed7c4d9e-4a58-4240-91b0-1bfdf63e7b9b.jpeg" alt="Hugo Calderano comemorando" loading="lazy"></figure>
-    <h3><a href="https://www.sonoticiaboa.com.br/2026/12/14/hugo-calderano-campeao-wtt-finals" target="_blank" rel="noopener">Hugo Calderano faz história: 1º campeão de fora da Ásia na final do tênis de mesa mundial</a></h3>
-    <p class="source">Só Notícia Boa</p>
-    <p>Em Hong Kong, o carioca Hugo Calderano venceu o japonês Shunsuke Togami por 4 a 3 numa final apertadíssima do WTT Finals. Com isso, virou o primeiro jogador nascido fora da Ásia a levar o título, num esporte dominado há décadas por chineses e japoneses.</p>
-    <p class="why">Um brasileiro no topo de um esporte que parecia ter dono.</p>
-  </article>
+<article>
+  <img src="https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/12/Design-sem-nome-2026-12-14T100432.714.jpg" alt="" loading="lazy">
+  <h3><a href="https://www.sonoticiaboa.com.br/2026/12/14/menino-cego-8-anos-corredor-recordes" target="_blank" rel="noopener">Menino cego de 8 anos corredor estabelece marcas inéditas e inspira crianças</a></h3>
+  <p class="src">Só Notícia Boa</p>
+  <p>Balthazar Winter, de 8 anos, mora em Kent, na Inglaterra, e enxerga apenas cerca de 2% do campo visual. Mesmo assim, corre — e acabou registrando os primeiros tempos oficiais para crianças cegas da sua idade. O sonho dele é competir nas Paralimpíadas de 2032.</p>
+</article>
 
-  <article>
-    <figure><img src="https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/15074349/Mongabay_Thumbnail_WomenJaguar_Featured-338x512.jpg" alt="Mulheres chinantecas monitorando a floresta" loading="lazy"></figure>
-    <h3><a href="https://news.mongabay.com/short-article/2026/12/the-women-tracking-jaguars-in-mexicos-last-rainforests/" target="_blank" rel="noopener">The women tracking jaguars in Mexico's last rainforests</a></h3>
-    <p class="source">Mongabay</p>
-    <p>In the La Chinantla region of Oaxaca, a group of Indigenous Chinantec women watch over their forest with camera traps and a deep knowledge of the land. Their cameras have recorded at least 24 mammal species, including jaguars, pumas and ocelots.</p>
-    <p class="why">The forest's best census-takers are the people who grew up in it.</p>
-  </article>
+<h2>🛠️ Tecnologia, História &amp; Curiosidades</h2>
 
-  <article>
-    <figure><img src="https://reasonstobecheerful.world/wp-content/uploads/2026/12/Niv_DSC5710-scaled.jpg" alt="Nivatha Balendra no laboratório" loading="lazy"></figure>
-    <h3><a href="https://reasonstobecheerful.world/turning-garbage-into-soap/" target="_blank" rel="noopener">Today's Cooking Oil Could Become Tomorrow's Soap</a></h3>
-    <p class="source">Reasons to be Cheerful</p>
-    <p>Canadian scientist Nivatha Balendra started a company, Dispersa, that lets microbes ferment food waste like used fryer oil into a soap ingredient free of palm oil and petroleum. Production is scaling up in Nova Scotia; the main hurdle now is getting the price down to match the petroleum version.</p>
-    <p class="why">Yesterday's fries, today's dish soap.</p>
-  </article>
-</section>
+<article>
+  <img src="https://www.sciencedaily.com/images/1920/carbonized-papyrus-scroll.webp" alt="" loading="lazy">
+  <h3><a href="https://www.sciencedaily.com/releases/2026/12/261214013834.htm" target="_blank" rel="noopener">Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets</a></h3>
+  <p class="src">ScienceDaily</p>
+  <p>The Herculaneum scrolls were carbonized by Vesuvius in 79 CE, and since both the ink and the burnt papyrus are mostly carbon, reading them without unrolling has been fiendishly hard. A team from NIST and UC Berkeley wrote on fresh papyrus with lead-containing ink, baked it in a furnace, and showed that X-ray fluorescence can still pick up the lead at every concentration they tried. These “fake ancient scrolls,” with known text, can now be used to train the software that virtually unrolls the real ones.</p>
+  <p class="why">Why it’s cool: to read a 2,000-year-old library, scientists first had to bake their own.</p>
+</article>
 
-<section>
-  <h2>🛠️ Tecnologia, História &amp; Curiosidades</h2>
+<article>
+  <img src="https://th-thumbnailer.cdn-si-edu.com/OvB6NqnmE_RSJjmyK5Sm2AQ4ko0=/420x240/filters:focal(3473x2315:3474x2316)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/79/18/79181163-05d1-44c7-bdce-3e1b32d0863c/lucid_0212_2026_mpm_003.jpg" alt="" loading="lazy">
+  <h3><a href="https://www.smithsonianmag.com/smart-news/this-antwerp-museum-was-once-a-printing-house-that-made-the-world-most-esteemed-books-from-early-atlases-to-a-polyglot-bible-180990055/" target="_blank" rel="noopener">This Antwerp Museum Was Once a Printing House That Made the World’s Most Esteemed Books</a></h3>
+  <p class="src">Smithsonian Magazine</p>
+  <p>The Plantin-Moretus Museum in Antwerp occupies the house and workshop of a printing dynasty that produced some of Europe’s most prized books, from early atlases to a multilingual Bible. Freshly renovated, it holds tens of thousands of volumes, the two oldest surviving printing presses in the world, and paintings by Rubens, a friend of the family.</p>
+  <p class="why">Why it’s cool: you can stand where the Renaissance was literally pressed onto paper.</p>
+</article>
 
-  <article>
-    <figure><img src="https://img.atlasobscura.com/LJKSB3JRyYDEjFi-dcMn0vu7mob24vX6ft3-IbDieHA/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy81Mjcz/NzliYy1lMGFhLTQw/M2EtOWM1Mi05ZjJi/OTY4OTQxN2U5MTM4/ZWU1Mzg5YWY1YzZi/NzZfbWFya2V0X3N0/cmVldF9zcXVhcmVf/cmVmLmpwZw.jpg" alt="Citação de Victor Hugo gravada no calçamento de Saint Peter Port" loading="lazy"></figure>
-    <h3><a href="https://www.atlasobscura.com/places/a-seance-with-victor" target="_blank" rel="noopener">A Séance With Victor</a></h3>
-    <p class="source">Atlas Obscura</p>
-    <p>Victor Hugo spent 15 years in exile on Guernsey, and in 2019 one of his quotes was set into the granite of a street in St Peter Port. Stand near it and your phone finds a free, offline Wi-Fi network hosting an interactive "séance" with Hugo — plus Guernsey folklore, stories and games.</p>
-    <p class="why">A haunted hotspot, in the nicest possible way.</p>
-  </article>
+<article>
+  <img src="https://img.atlasobscura.com/Ucrq08gT7BCXPnkGMvOpk2Nm4VC5E10MKqdq8OL6nb4/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy82ZWNk/ZjgyMi1jZjhjLTQz/ZmYtOTE2YS1mYzgy/ODA5Y2EzNjZkYmU3/MzJhMDk1MGU5MmRi/MTlfRFNDXzkyNzUu/anBn.jpg" alt="" loading="lazy">
+  <h3><a href="https://www.atlasobscura.com/places/le-moque-tortue" target="_blank" rel="noopener">Le Moque-Tortue in Shediac, New Brunswick</a></h3>
+  <p class="src">Atlas Obscura</p>
+  <p>In an old farmhouse in a small Canadian town, a bistro invites you to sit down with any of more than 5,000 board games. The whole place leans into an <em>Alice in Wonderland</em> theme — including hundreds of clocks, all stopped at 6:05.</p>
+  <p class="why">Why it’s cool: a café where time has, quite deliberately, stopped.</p>
+</article>
 
-  <article>
-    <h3><a href="https://phys.org/news/2026-12-spinal-drummers-dont-die-higher.html" target="_blank" rel="noopener">Study inspired by 'This Is Spinal Tap' finds drummers don't die at a higher rate</a></h3>
-    <p class="source">Phys.org</p>
-    <p>The 1984 mockumentary's most famous running joke is a band that keeps losing drummers in absurd ways. Researchers decided to actually check the numbers for real rock drummers — and found they don't die any more often than other musicians.</p>
-    <p class="why">Science, occasionally, exists to settle a 40-year-old joke.</p>
-  </article>
-</section>
+<h2>🎨 Arte &amp; Design</h2>
 
-<section>
-  <h2>🎨 Arte &amp; Design</h2>
+<article>
+  <img src="https://jornal.usp.br/wp-content/uploads/2026/12/20261215_Titulo_Honoris_Causa_Claudia-Andujar_257-26_Foto-Marcos-Santos_Usp-Imagens-38.jpg" alt="" loading="lazy">
+  <h3><a href="https://jornal.usp.br/comunicados/ya-pihi-topraru-lideranca-indigena-sauda-titulo-de-doutora-honoris-causa-a-claudia-andujar/" target="_blank" rel="noopener">“ya pihi topraru”: liderança indígena saúda título de Doutora Honoris Causa a Claudia Andujar</a></h3>
+  <p class="src">Jornal da USP</p>
+  <p>A USP concedeu o título de Doutora Honoris Causa à fotógrafa Claudia Andujar, que passou décadas registrando — e defendendo — o povo Yanomami. Na cerimônia, o xamã e líder Davi Kopenawa falou em homenagem à amiga de longa data. Um reconhecimento a uma obra em que fotografia e cuidado com o outro andam juntos.</p>
+  <p class="why">Por que é legal: poucas obras fotográficas brasileiras mudaram tanto a forma como o país olha para a floresta.</p>
+</article>
 
-  <article>
-    <figure><img src="https://www.thisiscolossal.com/wp-content/uploads/2026/12/analog-1.jpg" alt="Cena do documentário Analog" loading="lazy"></figure>
-    <h3><a href="https://www.thisiscolossal.com/2026/12/henry-thong-film-photography-documentary/" target="_blank" rel="noopener">In an Era of Digital Abundance, 'Analog' Follows the Photographers Returning to Film</a></h3>
-    <p class="source">Colossal</p>
-    <p>Director Henry Thong released <em>Analog</em>, a feature-length documentary free on YouTube, about people of several generations picking film cameras back up. His take: many young photographers are choosing a slower, more deliberate way of seeing, where every frame costs something and so means something.</p>
-    <p class="why">Thirty-six exposures as a small act of patience.</p>
-  </article>
+<article>
+  <img src="https://th-thumbnailer.cdn-si-edu.com/3ED2raNHeyXG5ufmTlAmdejIwVA=/420x240/filters:focal(1024x692:1025x693)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/3f/29/3f29f306-4c88-4004-aa44-f3c50d5af44f/f1.jpg" alt="" loading="lazy">
+  <h3><a href="https://www.smithsonianmag.com/smart-news/a-highly-expansive-soil-known-as-yazoo-clay-tore-apart-a-frank-lloyd-wright-home-in-mississippi-now-a-major-restoration-aims-to-open-it-to-the-public-for-the-first-time-180990058/" target="_blank" rel="noopener">A Highly Expansive Soil Known as Yazoo Clay Tore Apart a Frank Lloyd Wright Home in Mississippi</a></h3>
+  <p class="src">Smithsonian Magazine</p>
+  <p>“Fountainhead,” in Jackson, is the last Frank Lloyd Wright house in Mississippi — and for years it has been slowly pulled apart by Yazoo clay, a soil that swells and shrinks dramatically with moisture. The Mississippi Museum of Art is now leading a major restoration, with the goal of opening the house to the public for the first time.</p>
+  <p class="why">Why it’s cool: even a masterpiece of organic architecture has to negotiate with the ground beneath it.</p>
+</article>
 
-  <article>
-    <figure><img src="https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/6783-e1797269656982-324x160.jpg" alt="Esquilo atacando uma coruja por trás" loading="lazy"></figure>
-    <h3><a href="https://www.goodnewsnetwork.org/244772-2/" target="_blank" rel="noopener">Squirrel's Sneak Attack on an Owl Wins 2026 Comedy Wildlife Photo Awards</a></h3>
-    <p class="source">Good News Network</p>
-    <p>The Comedy Wildlife Photography Awards celebrate the moments when nature forgets to look dignified. This year's overall winner caught a squirrel launching an ambush on an unsuspecting owl — perfect timing, zero grace.</p>
-    <p class="why">Wildlife photography's best blooper reel.</p>
-  </article>
-</section>
+<article>
+  <h3><a href="https://agencia.fapesp.br/emanoel-araujo-ventos-do-benim/59828" target="_blank" rel="noopener">Emanoel Araujo – Ventos do Benim</a></h3>
+  <p class="src">Agência FAPESP</p>
+  <p>O Museu Afro Brasil, no Parque Ibirapuera, mostra fotografias inéditas que o artista e fundador do museu, Emanoel Araujo (1940–2022), fez em viagens ao Benim entre 2007 e 2013. As imagens, escolhidas de um acervo de cerca de 600, costuram os laços entre o Benim e o Brasil — especialmente a Bahia. Fica em cartaz até 21 de fevereiro de 2027, com entrada gratuita às quartas.</p>
+  <p class="why">Por que é legal: um passeio pelo outro lado do Atlântico pelos olhos de quem dedicou a vida a essa ponte.</p>
+</article>
 
-<section>
-  <h2>📜 Neste dia</h2>
-  <div class="block">
-    <p><strong>15 de dezembro de 1907</strong> — Nasce no Rio de Janeiro <a href="https://pt.wikipedia.org/wiki/Oscar_Niemeyer" target="_blank" rel="noopener">Oscar Niemeyer</a>, o arquiteto que ensinou o concreto a fazer curvas. Da Pampulha a Brasília, do Copan ao MAC de Niterói, ele dizia que não era o ângulo reto que o atraía, mas "a curva livre e sensual" — a das montanhas, do mar e dos rios do Brasil. Trabalhou até depois dos 100 anos.</p>
-  </div>
-</section>
+<h2>📜 Neste dia</h2>
+<div class="box">
+  <p style="margin:0"><strong>16 de dezembro de 1843</strong> — o matemático John T. Graves escreve ao amigo William Rowan Hamilton contando que descobriu um novo sistema de números de oito dimensões: os <a href="https://pt.wikipedia.org/wiki/Octoni%C3%B5es" target="_blank" rel="noopener">octoniões</a>. Hamilton tinha criado os quatérnions dois meses antes; os octoniões, ainda mais estranhos (neles, (a·b)·c nem sempre é igual a a·(b·c)), hoje aparecem na física teórica e na teoria das cordas.</p>
+</div>
 
-<section>
-  <h2>📖 Leitura longa</h2>
-  <div class="block">
-    <figure><img src="https://images.aeonmedia.co/images/9cc3d019-dc01-4329-9bc8-1da0389ad176/essay-f0304434-protein_illustration.jpg?width=1200&amp;quality=75&amp;format=auto" alt="Ilustração de uma proteína dobrada" loading="lazy"></figure>
-    <h3><a href="https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less" target="_blank" rel="noopener">Structural limits</a></h3>
-    <p class="source">Aeon · Gregor Greslehner</p>
-    <p>A calm, hype-free essay about what it means to understand something in science. Its case study is protein folding: software can now predict a protein's 3D shape astonishingly well, yet predicting a shape is not the same as explaining <em>why</em> the chain folds that way.</p>
-    <p>A good one for a slow morning — it's really about the old difference between knowing an answer and knowing the reason, and why scientists still need the second.</p>
-  </div>
-</section>
+<h2>📖 Leitura longa</h2>
+<article>
+  <img src="https://www.quantamagazine.org/wp-content/uploads/2026/12/Spinning-Asteroids-cr.Raven-Jiang-Default.webp" alt="" loading="lazy">
+  <h3><a href="https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/" target="_blank" rel="noopener">These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?</a></h3>
+  <p class="src">Quanta Magazine</p>
+  <p>Most asteroids are thought to be “rubble piles” — loose heaps of rock held together by feeble gravity — so if they spin too fast, they should fly apart. Yet astronomers keep finding dozens of “superfast rotators” whirling well past that limit. Quanta’s piece follows the puzzle and what it may mean for what asteroids — leftovers from the birth of the solar system — are really made of.</p>
+  <p class="why">Why it’s cool: a calm, curious detective story about the small stuff orbiting overhead.</p>
+</article>
 
 <footer>
-  <p>Pronto, é isso por hoje ☕</p>
-  <a href="editions/2026-12-14.html">← Edição anterior (14 de dezembro)</a>
+  Pronto, é isso por hoje ☕
+  <a href="editions/2026-12-15.html">← Edição anterior (15 de dezembro)</a>
 </footer>
 
-</main>
+</div>
 </body>
 </html>
