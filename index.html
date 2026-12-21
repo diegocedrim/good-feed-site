@@ -3,258 +3,205 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Good Feed — 20 de dezembro de 2026</title>
+<title>Good Feed — 21 de dezembro de 2026</title>
 <style>
   :root {
-    --bg: #faf6ef;
-    --card: #fffdf8;
-    --text: #2b2723;
-    --muted: #7a7065;
-    --accent: #a0522d;
-    --line: #e8dfd2;
-    --why: #f3ece0;
+    --bg: #faf6ef; --fg: #2b2622; --muted: #7a6f64; --accent: #a4562f;
+    --card: #fffdf8; --line: #e8dfd2; --why: #f3ebdd;
   }
   @media (prefers-color-scheme: dark) {
     :root {
-      --bg: #1c1a17;
-      --card: #24211d;
-      --text: #e9e3d9;
-      --muted: #a59b8e;
-      --accent: #e0a77f;
-      --line: #3a352f;
-      --why: #2d2924;
+      --bg: #1d1a17; --fg: #e9e2d8; --muted: #a59a8d; --accent: #e09a6f;
+      --card: #25211d; --line: #3a332c; --why: #2f2924;
     }
   }
   * { box-sizing: border-box; }
   html { -webkit-text-size-adjust: 100%; }
   body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--text);
-    font-family: Georgia, "Iowan Old Style", "Palatino Linotype", Palatino, serif;
-    font-size: 19px;
-    line-height: 1.65;
+    margin: 0; background: var(--bg); color: var(--fg);
+    font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+    font-size: 18px; line-height: 1.65;
   }
-  .wrap { max-width: 680px; margin: 0 auto; padding: 48px 22px 64px; }
+  main { max-width: 680px; margin: 0 auto; padding: 48px 22px 64px; }
   header { text-align: center; margin-bottom: 48px; }
-  header h1 { font-size: 2.4em; margin: 0; letter-spacing: 0.02em; font-weight: normal; }
+  header h1 { font-size: 2.6rem; margin: 0; letter-spacing: -0.5px; font-weight: normal; }
   header .date { color: var(--muted); font-style: italic; margin: 6px 0 14px; }
-  header .hello { margin: 0 auto; max-width: 520px; }
+  header .hello { margin: 0; }
   h2 {
-    font-size: 1.05em;
-    text-transform: uppercase;
-    letter-spacing: 0.12em;
-    color: var(--accent);
-    font-weight: normal;
-    border-bottom: 1px solid var(--line);
-    padding-bottom: 8px;
-    margin: 56px 0 24px;
+    font-size: 1.3rem; font-weight: normal; margin: 56px 0 20px;
+    padding-bottom: 8px; border-bottom: 1px solid var(--line);
   }
-  article { margin: 0 0 40px; }
+  article { margin: 0 0 36px; }
   article img, figure img {
-    width: 100%;
-    height: auto;
-    max-height: 380px;
-    object-fit: cover;
-    border-radius: 6px;
-    display: block;
-    margin-bottom: 14px;
-    background: var(--line);
+    width: 100%; height: auto; border-radius: 6px; display: block;
+    margin-bottom: 14px; background: var(--line);
   }
-  article h3 { font-size: 1.25em; line-height: 1.3; margin: 0 0 4px; font-weight: normal; }
-  a { color: var(--text); text-decoration-color: var(--accent); text-underline-offset: 3px; }
-  a:hover { color: var(--accent); }
-  .src { color: var(--muted); font-size: 0.82em; margin: 0 0 10px; font-style: italic; }
+  article h3 { font-size: 1.2rem; line-height: 1.35; margin: 0 0 4px; font-weight: bold; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  article h3 a { color: var(--fg); }
+  article h3 a:hover { color: var(--accent); }
+  .src { font-size: 0.85rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; margin: 0 0 10px; font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
   article p { margin: 0 0 10px; }
-  .why {
-    background: var(--why);
-    border-left: 3px solid var(--accent);
-    padding: 8px 14px;
-    font-size: 0.9em;
-    border-radius: 0 4px 4px 0;
-  }
-  figure { margin: 0 0 16px; }
-  figure img { max-height: 520px; object-fit: cover; }
-  figcaption { color: var(--muted); font-size: 0.9em; font-style: italic; }
-  .box {
-    background: var(--card);
-    border: 1px solid var(--line);
-    border-radius: 8px;
-    padding: 18px 20px;
-  }
-  .box p { margin: 0 0 10px; }
-  .box p:last-child { margin-bottom: 0; }
-  footer {
-    margin-top: 72px;
-    padding-top: 24px;
-    border-top: 1px solid var(--line);
-    text-align: center;
-    color: var(--muted);
-    font-size: 1.05em;
-  }
+  .why { background: var(--why); padding: 8px 14px; border-radius: 6px; font-size: 0.95rem; font-style: italic; }
+  figure { margin: 0; }
+  figcaption { color: var(--muted); font-size: 0.95rem; font-style: italic; }
+  .box { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 20px 22px; }
+  footer { text-align: center; margin-top: 72px; padding-top: 24px; border-top: 1px solid var(--line); color: var(--muted); }
   @media (max-width: 480px) {
-    body { font-size: 17.5px; }
-    .wrap { padding: 32px 16px 48px; }
-    header h1 { font-size: 2em; }
+    body { font-size: 17px; }
+    main { padding: 32px 16px 48px; }
+    header h1 { font-size: 2.1rem; }
   }
 </style>
 </head>
 <body>
-<div class="wrap">
+<main>
 
 <header>
   <h1>Good Feed</h1>
-  <p class="date">domingo, 20 de dezembro de 2026</p>
-  <p class="hello">Bom dia, Diego! Domingo de véspera de verão: hoje tem uma força nova da física, morcegos que usam as asas como radiador e um fermento norueguês com mais de mil anos de história.</p>
+  <p class="date">Segunda-feira, 21 de dezembro de 2026</p>
+  <p class="hello">Bom dia, Diego! Hoje começa o verão — pegue o café e venha com calma. ☀️</p>
 </header>
 
 <h2>🌌 Foto do dia</h2>
 <figure>
-  <a href="https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/" target="_blank" rel="noopener"><img src="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg?w=1600&amp;h=1600&amp;fit=clip" alt="Composição com o pôr do sol de cada mês de um ano, visto de Santa Monica, na Califórnia"></a>
-  <figcaption>Um pôr do sol por mês, de dezembro a dezembro, fotografados do mesmo ponto em Santa Monica: dá para ver o Sol “caminhar” no horizonte ao longo do ano. Amanhã é solstício — e, aqui no Brasil, começa o verão. (Aaron Wilhelm / APOD)</figcaption>
+  <a href="https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/" target="_blank" rel="noopener"><img src="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/NGC1365_Bayliss.jpg?w=2048&amp;h=2048&amp;fit=clip" alt="NGC 1365, a Grande Galáxia Espiral Barrada" loading="lazy"></a>
+  <figcaption>NGC 1365, the Great Barred Spiral Galaxy, 60 million light-years away: its bar funnels gas toward a black hole spinning at nearly the speed of light. (NASA APOD · Michele Hernandez Bayliss)</figcaption>
 </figure>
 
 <h2>🔬 Ciência &amp; Espaço</h2>
 
 <article>
-  <img src="https://super.abril.com.br/wp-content/uploads/2026/12/SI_novo-tipo-de-forca_site.jpg" alt="" loading="lazy">
-  <h3><a href="https://super.abril.com.br/ciencia/novo-tipo-de-forca-e-medida-diretamente-pela-primeira-vez/" target="_blank" rel="noopener">Novo tipo de força é medido diretamente pela primeira vez</a></h3>
-  <p class="src">Superinteressante</p>
-  <p>Cargas iguais se repelem — isso todo mundo aprende com balões esfregados no cabelo. Mas, nos anos 1980, físicos previram um segundo tipo de empurrão: quando uma partícula carregada se move paralela a uma parede também carregada, dentro de água com sal, ela desequilibra os íons ao redor e acaba “expulsa” por uma pressão extra. Essa força de sustentação eletroviscosa perde intensidade bem mais devagar com a distância e, longe da parede, chega a superar a repulsão comum. Agora, pela primeira vez, ela foi medida diretamente.</p>
-  <p class="why">Por que é legal: uma previsão de 40 anos, escondida em algo tão banal quanto sal na água, finalmente confirmada.</p>
+  <h3><a href="https://www.sciencedaily.com/releases/2026/12/261220203223.htm" target="_blank" rel="noopener">Scientists found the missing nutrients bees need, boosting colonies up to 15-fold</a></h3>
+  <p class="src">ScienceDaily</p>
+  <p>Pollen, it turns out, doesn't always give honeybees everything they need. When researchers added the nutrients it was missing, colonies raised up to 15 times as many young to the pupal stage. In later field trials, a feed based on the same idea cut winter colony losses nearly in half.</p>
+  <p class="why">Why it's cool: a diet fix, rather than a new chemical, could help the bees that pollinate our food.</p>
 </article>
 
 <article>
-  <img src="https://scx1.b-cdn.net/csz/news/800a/2026/carina-nebula-image-fr-1.jpg" alt="" loading="lazy">
-  <h3><a href="https://phys.org/news/2026-12-images-roman-telescope-bright-future.html" target="_blank" rel="noopener">First images from Roman telescope foretell bright future</a></h3>
-  <p class="src">Phys.org (via Cornell University)</p>
-  <p>NASA’s Nancy Grace Roman Space Telescope has shown its first pictures, and they are already impressive. A billion-pixel mosaic of the Carina Nebula took just nine hours — a job that would have needed over a month with earlier telescopes — and a portrait of the Milky Way’s core packs in some 300 million stars. Roman has a mirror the size of Hubble’s but a far wider view, and it carries a coronagraph that blocks starlight so it can try to photograph planets around other stars directly.</p>
-  <p class="why">Why it’s cool: a new eye on the sky that can map in hours what used to take weeks.</p>
+  <h3><a href="https://www.sciencedaily.com/releases/2026/12/261218015837.htm" target="_blank" rel="noopener">Scientists discover a bizarre worm that deletes 61% of its own DNA</a></h3>
+  <p class="src">ScienceDaily</p>
+  <p>Early in its development, this worm throws away about 61% of its genome. Only two cells, the ones that go on to make the next generation, keep the full instruction set. Working out how the worm cuts its DNA so precisely could inspire new gene-editing tools.</p>
 </article>
 
 <article>
-  <img src="https://www.sciencedaily.com/images/1920/plant-animal-ocean-microbe.webp" alt="" loading="lazy">
-  <h3><a href="https://www.sciencedaily.com/releases/2026/12/261216074049.htm" target="_blank" rel="noopener">Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant</a></h3>
-  <p class="src">ScienceDaily (via Concordia University)</p>
-  <p>In the Beaufort Sea, north of the Yukon, researchers stumbled on a bacterium they named <em>Porticoccus arcticus</em>. Its genes suggest it grabs CO₂ by combining it with acetone that floats naturally in seawater, while also harvesting sunlight with a light-catching protein. At some sampling sites it made up nearly a tenth of all bacteria detected, so it may quietly matter for how carbon moves through nutrient-poor polar waters.</p>
-  <p class="why">Why it’s cool: a mixed-strategy survivor, found by accident, in one of the emptiest seas on Earth.</p>
+  <h3><a href="https://phys.org/news/2026-12-saturn-moon-titan-icy-clouds.html" target="_blank" rel="noopener">Saturn's moon Titan: How its icy clouds could form complex organic molecules</a></h3>
+  <p class="src">Phys.org</p>
+  <p>Chemists at the University of Hawaiʻi at Mānoa report that ice particles in Titan's clouds may act as tiny workbenches for carbon-based compounds of the kind associated with life. The work suggests one way complex organic chemistry can arise far from Earth.</p>
+  <p class="why">Why it's cool: NASA's Dragonfly rotorcraft is set to fly there in the 2030s and check.</p>
 </article>
 
 <h2>🌱 Natureza &amp; Animais</h2>
 
 <article>
-  <img src="https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/12/Design-sem-nome-2026-12-17T112448.671.jpg" alt="" loading="lazy">
-  <h3><a href="https://www.sonoticiaboa.com.br/2026/12/17/cientistas-ajudam-coalas-reproducao-reserva" target="_blank" rel="noopener">Cientistas ajudam coalas a ter filhotes, repovoam parque e eles já são 25, após 20 anos</a></h3>
+  <a href="https://www.smithsonianmag.com/smart-news/naked-mole-rats-just-got-weirder-the-wrinkly-hairless-critters-can-breathe-partly-through-their-skin-throughout-their-lives-180990075/" target="_blank" rel="noopener"><img src="https://th-thumbnailer.cdn-si-edu.com/jubr5AkxmVCc4Rq0WaqlGvdfqwY=/420x240/filters:focal(513x342:514x343)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/45/73/45732efe-deb8-4a4e-a507-bc500326b048/6257901626_bf091c1ce9_o.webp" alt="Rato-toupeira-pelado" loading="lazy"></a>
+  <h3><a href="https://www.smithsonianmag.com/smart-news/naked-mole-rats-just-got-weirder-the-wrinkly-hairless-critters-can-breathe-partly-through-their-skin-throughout-their-lives-180990075/" target="_blank" rel="noopener">Naked Mole-Rats Just Got Weirder: They Can Breathe Partly Through Their Skin</a></h3>
+  <p class="src">Smithsonian Magazine</p>
+  <p>In adult mammals, skin breathing is a rounding error, usually less than 1% of gas exchange. Naked mole-rats break the rule and keep taking in a real share of their oxygen through their wrinkly, hairless skin for their whole lives.</p>
+  <p class="why">Why it's cool: the same animal already resists cancer and barely seems to age.</p>
+</article>
+
+<article>
+  <a href="https://www.sonoticiaboa.com.br/2026/12/21/oncinha-preta-sobrevive-bagheera-maragogi" target="_blank" rel="noopener"><img src="https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/12/oncinha-bagheera-1200x840-1.jpg" alt="Filhote de onça-preta Bagheera" loading="lazy"></a>
+  <h3><a href="https://www.sonoticiaboa.com.br/2026/12/21/oncinha-preta-sobrevive-bagheera-maragogi" target="_blank" rel="noopener">Oncinha-preta sobrevive graças aos cuidados de um jovem brasileiro</a></h3>
   <p class="src">Só Notícia Boa</p>
-  <p>A reserva Pooh Corner, em Brisbane, na Austrália, não registrava um coala sequer havia mais de duas décadas. Pesquisadores da Universidade de Queensland começaram a levar para lá animais resgatados de áreas urbanas — e eles não só se adaptaram como passaram a se reproduzir. Hoje já são mais de 25 coalas vivendo no parque.</p>
-  <p class="why">Por que é legal: às vezes, devolver um bicho ao lugar certo é tudo que a natureza precisa para recomeçar.</p>
+  <p>Num ecoparque em Maragogi (AL), o filhote Bagheera não conseguia absorver o leite e passou semanas alimentado por sonda. O irmão não resistiu, mas ele vingou. Hoje está saudável e faz parte de um projeto de banco genético para a conservação da onça, ameaçada no Brasil.</p>
 </article>
 
 <article>
-  <img src="https://www.sciencedaily.com/images/1920/iridescence-frog-skin.webp" alt="" loading="lazy">
-  <h3><a href="https://www.sciencedaily.com/releases/2026/12/261215075930.htm" target="_blank" rel="noopener">This Australian frog has a hidden color-shifting superpower</a></h3>
-  <p class="src">ScienceDaily (via University of Newcastle)</p>
-  <p>The endangered green and golden bell frog hides a patch of skin on its inner thighs that looks blue from one angle and green from another — the first time iridescence has been recorded in this species. The flash of blue probably startles predators when the frog leaps away. Because iridescence needs neatly stacked reflective cells, the finding also challenges an older idea of how frogs produce blue at all.</p>
-  <p class="why">Why it’s cool: a secret shimmer that only shows up mid-jump.</p>
-</article>
-
-<article>
-  <img src="https://scx1.b-cdn.net/csz/news/800a/2026/thermal-image-of-a-bat.jpg" alt="" loading="lazy">
-  <h3><a href="https://phys.org/news/2026-12-wings-duty-flight-generating-loss.html" target="_blank" rel="noopener">Bat wings do double duty in flight, generating lift and regulating heat loss</a></h3>
-  <p class="src">Phys.org (via Rice University)</p>
-  <p>Researchers from Rice University filmed wild bats in Belize with thermal cameras before flight, right after, and after a short rest. The bats’ arms stayed at a steady temperature, but the thin wing membranes cooled down in the air and warmed back up afterwards — at a pace that suggests the bats actively control it, probably by redirecting blood flow. That is rare: mammals usually shed heat through ears or skin, not through the limbs they move with.</p>
-  <p class="why">Why it’s cool: the same wing is both an engine and a radiator.</p>
+  <h3><a href="https://phys.org/news/2026-12-fleas-eaten.html" target="_blank" rel="noopener">How water fleas assess the risk of being eaten</a></h3>
+  <p class="src">Phys.org</p>
+  <p>Biologists from Cologne and LMU Munich showed how tiny <em>Daphnia</em> sense the threat of predators nearby. That sense of danger, which the researchers call a "landscape of fear," decides where the water fleas swim and settle. Fear, in other words, draws a map.</p>
 </article>
 
 <h2>🧑‍🤝‍🧑 Histórias Humanas</h2>
 
 <article>
-  <img src="https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/12/58a5be11-0770-4e06-bb45-d47cff3ae025.jpeg" alt="" loading="lazy">
-  <h3><a href="https://www.sonoticiaboa.com.br/2026/12/20/aluno-com-deficiencia-intelectual-nota-maxima-tcc-fisica" target="_blank" rel="noopener">Aluno com deficiência intelectual tira nota máxima em TCC de Física</a></h3>
+  <a href="https://www.sonoticiaboa.com.br/2026/12/21/idosa-103-anos-costura-naninhas-doa-criancas-natal" target="_blank" rel="noopener"><img src="https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/12/Design-sem-nome-2026-12-21T092850.934.jpg" alt="Dona Elcy com as naninhas" loading="lazy"></a>
+  <h3><a href="https://www.sonoticiaboa.com.br/2026/12/21/idosa-103-anos-costura-naninhas-doa-criancas-natal" target="_blank" rel="noopener">Aos 103 anos, dona Elcy costura 150 naninhas para crianças de creche</a></h3>
   <p class="src">Só Notícia Boa</p>
-  <p>Aos 41 anos, Josué Costa de Souza se tornou o primeiro estudante com deficiência intelectual a se formar na Universidade do Estado do Pará (Uepa), em Belém — e com nota máxima no trabalho de conclusão. O tema do TCC foi a própria trajetória dele, da classe especial na escola até a licenciatura em Física.</p>
-  <p class="why">Por que é legal: um diploma que conta, ele mesmo, a história de como foi conquistado.</p>
+  <p>Em São José (SC), Elcy Assunção Padilha teve sozinha a ideia de costurar naninhas para uma creche pública. Em menos de três meses fez mais de 150, uma para cada criança neste Natal. E já está planejando o lote de 2027.</p>
+  <p class="why">Por que é legal: 103 anos e ainda fazendo planos para o ano que vem.</p>
 </article>
 
 <article>
-  <img src="https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/12/2b4b8fa3-75e1-40e3-910e-b56d93baa5eb.jpeg" alt="" loading="lazy">
-  <h3><a href="https://www.sonoticiaboa.com.br/2026/12/17/idoso-95-anos-assistencia-tecnica-familia" target="_blank" rel="noopener">Idoso de 95 anos adora consertar coisas e é a “assistência técnica” da família</a></h3>
+  <a href="https://www.sonoticiaboa.com.br/2026/12/21/lutador-entrega-titulo-ao-mestre-viagem-espanha" target="_blank" rel="noopener"><img src="https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/12/f4a8f956-f3ce-43e5-b605-2d0755880a3a.jpeg" alt="Lutadores de jiu-jitsu" loading="lazy"></a>
+  <h3><a href="https://www.sonoticiaboa.com.br/2026/12/21/lutador-entrega-titulo-ao-mestre-viagem-espanha" target="_blank" rel="noopener">Lutador abre mão de título e viagem à Espanha para homenagear seu mestre</a></h3>
   <p class="src">Só Notícia Boa</p>
-  <p>Seu Arnaldo, ex-caminhoneiro de 95 anos que vive em Minas Gerais, é quem a família chama quando algo quebra: tanquinho, computador, celular, ele dá um jeito. Recentemente ganhou de uma doadora uma cadeira de rodas motorizada, que os netos já apelidaram de “nave”.</p>
-  <p class="why">Por que é legal: curiosidade e mão na massa não têm idade de aposentadoria.</p>
+  <p>Num GP de jiu-jitsu em Feira de Santana (BA), Caio Jardim chegou à final e encontrou do outro lado o antigo professor, Leandro Carvalho. Em vez de lutar, entregou a vitória ao mestre, e junto foi o prêmio: uma viagem paga para a Copa do Mundo de 2027 em Valência.</p>
 </article>
 
 <article>
-  <img src="https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/12/b6d0c0df-1b8b-4218-89e9-ca6dbfe17bf5.jpeg" alt="" loading="lazy">
-  <h3><a href="https://www.sonoticiaboa.com.br/2026/12/20/pediram-570-ursinhos-para-criancas-sem-familia-no-natal-e-cidade-mandou-4-mil" target="_blank" rel="noopener">Pediram 570 ursinhos para crianças sem família no Natal e cidade mandou 4 mil</a></h3>
-  <p class="src">Só Notícia Boa</p>
-  <p>O serviço de acolhimento de Plymouth, na Inglaterra, pediu 570 bichos de pelúcia para dar às crianças sob seus cuidados neste Natal. A cidade respondeu com mais de 4 mil. Os ursinhos ficam numa sala montada especialmente para que cada criança escolha o seu, e a campanha aproveitou a atenção para procurar novas famílias acolhedoras.</p>
-  <p class="why">Por que é legal: um pedido pequeno que virou sete vezes mais carinho.</p>
+  <h3><a href="https://reasonstobecheerful.world/bogota-barrios-vitales/" target="_blank" rel="noopener">How Bogotá Took Back Its Streets With Paint and Plants</a></h3>
+  <p class="src">Reasons to be Cheerful</p>
+  <p>In Bogotá neighborhoods like San Felipe, the city has made streets safer for people on foot using little more than paint and plants. A resident describes a once-dangerous junction where drivers now slow down and give way. Neighborhoods are becoming places to walk again, not just places to drive through.</p>
 </article>
 
 <h2>🛠️ Tecnologia, História &amp; Curiosidades</h2>
 
 <article>
-  <img src="https://scx1.b-cdn.net/csz/news/800a/2026/detail-of-a-yeast-ring.jpg" alt="" loading="lazy">
-  <h3><a href="https://phys.org/news/2026-12-genomes-reveal-unique-history-norway.html" target="_blank" rel="noopener">Genomes reveal the unique history of Norway’s ancient brewing yeast</a></h3>
-  <p class="src">Phys.org (via NIBIO)</p>
-  <p>For generations, farmhouse brewers in western Norway dried their yeast on wooden rings and reused it batch after batch. Sequencing 64 samples of this “kveik” showed it is its own distinct, early-branching lineage of brewer’s yeast — found, as far as anyone knows, only in Norway — dating back at least 1,000 to 1,300 years. Each valley’s yeast barely mixes with the others, a living record of families keeping their own cultures alive.</p>
-  <p class="why">Why it’s cool: a family heirloom you can’t see, passed down for a millennium in a kitchen.</p>
-</article>
-
-<article>
-  <img src="https://super.abril.com.br/wp-content/uploads/2026/12/ME_areia-movedica_site.jpg" alt="" loading="lazy">
-  <h3><a href="https://super.abril.com.br/ciencia/como-se-forma-a-areia-movedica-e-por-que-ela-nao-engole-pessoas-como-nos-filmes/" target="_blank" rel="noopener">Como se forma a areia movediça e por que ela não ‘engole’ pessoas como nos filmes</a></h3>
-  <p class="src">Superinteressante</p>
-  <p>Areia movediça não é um tipo de areia, e sim um estado: o momento em que a água separa os grãos e eles param de se apoiar uns nos outros. Qualquer areia pode entrar e sair dessa condição. E, por pura flutuação (o velho empuxo de Arquimedes), um corpo humano não afunda por completo — a ciência do assunto, aliás, começou com um físico holandês que encheu a mala de amostras numas férias no Irã.</p>
-  <p class="why">Por que é legal: um dos grandes medos da infância desmontado com física de ensino médio.</p>
-</article>
-
-<article>
-  <img src="https://scx1.b-cdn.net/csz/news/800a/2026/was-footwear-to-blame.jpg" alt="" loading="lazy">
-  <h3><a href="https://phys.org/news/2026-12-foot-arthritis-common-wealthy-dutch.html" target="_blank" rel="noopener">Pointed shoes may help explain why foot arthritis was more common in wealthy Dutch</a></h3>
+  <h3><a href="https://phys.org/news/2026-12-dutch-platform-reveals-physics.html" target="_blank" rel="noopener">A Dutch train platform reveals the physics of waiting</a></h3>
   <p class="src">Phys.org</p>
-  <p>Researchers from Leiden examined the foot bones of 100 people buried in the Netherlands a few centuries ago — half from wealthy graves in Delft’s Nieuwe Kerk, half from working-class Arnhem. Arthritis showed up in 11 of the rich and just one of the workers. The wealthy wore fashionable pointed leather shoes, while workers walked in wooden clogs; longer lives and richer diets may also have played a part.</p>
-  <p class="why">Why it’s cool: skeletons remember fashion choices long after the shoes are gone.</p>
+  <p>Researchers watched a single bench on platform 2 at Eindhoven Central Station: who sits down, who gives up and who hovers nearby. They then treated the waiting crowd as a physics problem. The result is a small, charming model of how we share space with strangers.</p>
+  <p class="why">Why it's cool: your next wait for a train is secretly an experiment.</p>
+</article>
+
+<article>
+  <a href="https://www.smithsonianmag.com/smithsonian-institution/this-magnificent-ankylosaurus-skull-is-among-the-most-complete-ever-discovered-it-could-be-key-to-revealing-some-of-the-armored-dinosaurs-secrets-180990082/" target="_blank" rel="noopener"><img src="https://th-thumbnailer.cdn-si-edu.com/niEiEpOxO6zmhnfkJjhqiEWwoL0=/420x240/filters:focal(3900x2600:3901x2601)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/7b/b8/7bb8d01e-7d6f-4832-a3f9-e3cfdae4daf2/nmnh-2026-01815.jpg" alt="Crânio de anquilossauro" loading="lazy"></a>
+  <h3><a href="https://www.smithsonianmag.com/smithsonian-institution/this-magnificent-ankylosaurus-skull-is-among-the-most-complete-ever-discovered-it-could-be-key-to-revealing-some-of-the-armored-dinosaurs-secrets-180990082/" target="_blank" rel="noopener">This Magnificent Ankylosaurus Skull Is Among the Most Complete Ever Discovered</a></h3>
+  <p class="src">Smithsonian Magazine</p>
+  <p>Only the fourth Ankylosaurus skull ever found is now on display at the Smithsonian's National Museum of Natural History. Researchers are building 3D models of it to learn more about the armored dinosaur.</p>
+</article>
+
+<article>
+  <a href="https://super.abril.com.br/mundo-estranho/bateu-o-recorde-o-robo-que-resolve-um-cubo-magico-4x4x4-em-menos-de-dez-segundos/" target="_blank" rel="noopener"><img src="https://super.abril.com.br/wp-content/uploads/2026/12/cq5dam.web_.1280.1280.jpeg" alt="Robô resolvendo cubo mágico" loading="lazy"></a>
+  <h3><a href="https://super.abril.com.br/mundo-estranho/bateu-o-recorde-o-robo-que-resolve-um-cubo-magico-4x4x4-em-menos-de-dez-segundos/" target="_blank" rel="noopener">O robô que resolve um cubo mágico 4x4x4 em menos de dez segundos</a></h3>
+  <p class="src">Superinteressante</p>
+  <p>Quatro estudantes de Engenharia Mecatrônica da Universidade de Canterbury, na Nova Zelândia, montaram com orçamento apertado uma máquina que resolveu o cubo 4x4x4 em 9,806 segundos. O recorde anterior do Guinness era de 45,3 segundos. A inspiração veio de um vídeo do robô que detinha a marca anterior.</p>
+  <p class="why">Por que é legal: o recorde humano fica em torno de 15 segundos.</p>
 </article>
 
 <h2>🎨 Arte &amp; Design</h2>
 
 <article>
-  <img src="https://www.thisiscolossal.com/wp-content/uploads/2026/12/munson-2.jpg" alt="" loading="lazy">
-  <h3><a href="https://www.thisiscolossal.com/2026/12/portia-munson-her-chamber-installation/" target="_blank" rel="noopener">Portia Munson’s Diaphanous Bridal Chamber Drips with Lace and Tulle</a></h3>
+  <a href="https://www.thisiscolossal.com/2026/12/raija-jokinen-flax-figure-sculptures/" target="_blank" rel="noopener"><img src="https://www.thisiscolossal.com/wp-content/uploads/2026/12/RaijaJokinen_ASecret_2022_1-e1797862930634.jpg" alt="Escultura de linho de Raija Jokinen" loading="lazy"></a>
+  <h3><a href="https://www.thisiscolossal.com/2026/12/raija-jokinen-flax-figure-sculptures/" target="_blank" rel="noopener">Systems Entwine in Raija Jokinen's Poetic Flax Figures</a></h3>
   <p class="src">Colossal</p>
-  <p>In “Her Chamber,” artist Portia Munson builds an all-white bedroom under a ceiling made of wedding-dress skirts, crowded with thousands of found objects — milk glass, figurines, an old vanity. The installation opens in January at P·P·O·W in New York, alongside smaller sculptures that play with ideas of femininity and restraint.</p>
-  <p class="why">Why it’s cool: a dreamlike room that feels like stepping inside someone’s memory.</p>
+  <p>Finnish artist Raija Jokinen machine-stitches loose flax fibers until they hold their shape, then builds delicate human figures from them. Vines, roots and coral-like branches take the place of veins, so body and nature look like one system. A solo show opens at Galerie Pleiku in Berlin in January.</p>
 </article>
 
 <article>
-  <img src="https://img.atlasobscura.com/wfEd5KP2yxCTVUkyecF8fEghK2OzE9VN6VYqD7Li4lE/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy8wZTIx/OWYxMC0wNDk2LTQz/MjQtYWQ1NC0yNTU2/YzI2NmUwMWM3NmZi/NzU1M2NkOGYzMmI2/ZmFfMjAyNjExMjJf/MTEyMzUyLmpwZw.jpg" alt="" loading="lazy">
-  <h3><a href="https://www.atlasobscura.com/places/typewriter-muse" target="_blank" rel="noopener">Typewriter Muse in Riverside, California</a></h3>
+  <h3><a href="https://www.goodnewsnetwork.org/prague-reproduces-kindergarten-christmas-drawings-as-festive-lights-12-in-all/" target="_blank" rel="noopener">Prague Turns Kindergarten Christmas Drawings Into Festive Street Lights</a></h3>
+  <p class="src">Good News Network</p>
+  <p>Prague's third district takes Christmas drawings by kindergarteners and turns them into real street light displays. Seven new designs were added this year to last year's five, for twelve in all. The whole neighborhood is lit by a four-year-old's idea of a star.</p>
+</article>
+
+<article>
+  <a href="https://www.atlasobscura.com/places/little-sally" target="_blank" rel="noopener"><img src="https://img.atlasobscura.com/WyTNvqdGK1FDAVDr7PfXeA64HqUShTpd0mY8xgFLMHo/rs:fill:300:200:1/g:ce/c:2351:1567:nowe:418:1389/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy82NmY1/NjBlZi03YjBmLTQ1/N2MtYTRmYS0wYWYy/NmZiM2JhNjM4OWQw/NjNmZTczNDY4MTkx/YWJfSU1HXzU1NjIu/anBn.jpg" alt="Escultura de troll Little Sally" loading="lazy"></a>
+  <h3><a href="https://www.atlasobscura.com/places/little-sally" target="_blank" rel="noopener">Little Sally — High Point, North Carolina</a></h3>
   <p class="src">Atlas Obscura</p>
-  <p>Bob Marshall opened this shop after his father’s last words nudged him toward typewriters. Today it restores manual machines and lets visitors sit down and clack away in the showroom before buying one. Demand is so steady that repairs now have a waiting list of nearly three months.</p>
-  <p class="why">Why it’s cool: proof that beautifully engineered objects can outlive several generations of technology.</p>
+  <p>Down a short path in the woods stands a troll more than 10 feet tall, one of seven giant trolls hidden around North Carolina. Her "hair" is made of old furniture legs, a nod to High Point's history as a furniture capital.</p>
 </article>
 
 <h2>📜 Neste dia</h2>
 <div class="box">
-  <p><strong>20 de dezembro de 1946</strong> — Estreia em Nova York <a href="https://en.wikipedia.org/wiki/It%27s_a_Wonderful_Life" target="_blank" rel="noopener"><em>A Felicidade Não Se Compra</em></a> (<em>It’s a Wonderful Life</em>), de Frank Capra, com James Stewart. Foi recebido sem grande sucesso na época, mas com os anos virou um dos filmes de Natal mais amados do mundo — a história de um homem que descobre, com ajuda de um anjo, o quanto sua vida comum fez diferença para os outros.</p>
+  <p style="margin:0"><strong>21 de dezembro de 1913</strong> — The <em>New York World</em> printed Arthur Wynne's "word-cross," the puzzle usually called the first crossword. More than a century later, people still do one with their morning coffee. <a href="https://en.wikipedia.org/wiki/Crossword" target="_blank" rel="noopener">Read more on Wikipedia →</a></p>
 </div>
 
 <h2>📖 Leitura longa</h2>
 <article>
-  <img src="https://super.abril.com.br/wp-content/uploads/2026/12/SI_494_Felicidade.jpg" alt="" loading="lazy">
-  <h3><a href="https://super.abril.com.br/sociedade/finlandia-costa-rica-butao-o-que-podemos-aprender-com-os-paises-mais-felizes-do-mundo/" target="_blank" rel="noopener">Finlândia, Costa Rica, Butão: o que podemos aprender com os países mais felizes do mundo</a></h3>
-  <p class="src">Superinteressante · reportagem de capa</p>
-  <p>Na era em que tudo é medido, até a felicidade virou ranking. A reportagem de capa da Super percorre cinco lugares que, cada um à sua maneira, podem reivindicar o título de país mais feliz — Finlândia, Butão, Islândia, Costa Rica e Suíça — e pergunta o que exatamente cada um entende por felicidade. Um texto leve e curioso, que troca a comparação ansiosa por uma pergunta melhor: o que faz uma vida boa?</p>
-  <p class="why">Por que ler: combina com domingo, café e nenhuma pressa.</p>
+  <a href="https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us" target="_blank" rel="noopener"><img src="https://images.aeonmedia.co/images/feb1a67f-d9e0-4577-b031-ba920abf738e/essay-gettyimages-1294965815.jpg?width=1200&amp;quality=75&amp;format=auto" alt="Neandertal" loading="lazy"></a>
+  <h3><a href="https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us" target="_blank" rel="noopener">The hominin in the mirror</a></h3>
+  <p class="src">Aeon · Peter Sahlins</p>
+  <p>Ever since the first Neanderthal bones were found, scientists and novelists have used our extinct cousins to think about ourselves: brute or gentle, savage or sensitive. The historian Peter Sahlins traces how each era's Neanderthal reflects that era's ideas of what it means to be human. It's a slow, thoughtful read for a quiet moment.</p>
 </article>
 
 <footer>
   <p>Pronto, é isso por hoje ☕</p>
-  <a href="editions/2026-12-19.html">← Edição anterior (19 de dezembro)</a>
+  <a href="editions/2026-12-20.html">← Edição anterior (20 de dezembro)</a>
 </footer>
 
-</div>
+</main>
 </body>
 </html>
