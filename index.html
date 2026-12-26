@@ -3,24 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Good Feed — 25 de dezembro de 2026</title>
+<title>Good Feed — 26 de dezembro de 2026</title>
 <style>
   :root {
-    --bg: #f8f3ea;
+    --bg: #faf6ef;
     --card: #fffdf8;
-    --text: #2b2620;
-    --muted: #7a6f62;
-    --accent: #a5532f;
-    --rule: #e6dccb;
+    --text: #2b2724;
+    --muted: #7a6f64;
+    --accent: #a8572b;
+    --rule: #e7ddcf;
   }
   @media (prefers-color-scheme: dark) {
     :root {
-      --bg: #1c1915;
-      --card: #25211c;
-      --text: #ece4d6;
-      --muted: #a89c8b;
-      --accent: #e09a6f;
-      --rule: #3a342c;
+      --bg: #1c1a17;
+      --card: #24211d;
+      --text: #ece6dc;
+      --muted: #a89d90;
+      --accent: #e3a072;
+      --rule: #3a352f;
     }
   }
   * { box-sizing: border-box; }
@@ -29,202 +29,193 @@
     margin: 0;
     background: var(--bg);
     color: var(--text);
-    font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+    font-family: Georgia, "Iowan Old Style", "Palatino Linotype", Palatino, serif;
     font-size: 19px;
     line-height: 1.65;
   }
-  main { max-width: 680px; margin: 0 auto; padding: 48px 22px 64px; }
-  header { text-align: center; margin-bottom: 48px; }
-  header h1 { font-size: 2.6em; margin: 0; letter-spacing: -0.01em; font-weight: normal; }
-  header .date { color: var(--muted); font-style: italic; margin: 6px 0 14px; }
-  header .greeting { margin: 0 auto; max-width: 520px; }
+  .wrap { max-width: 680px; margin: 0 auto; padding: 48px 22px 64px; }
+  header { text-align: center; margin-bottom: 44px; }
+  header h1 { font-size: 2.4em; margin: 0; letter-spacing: 0.01em; font-weight: normal; }
+  header .date { color: var(--muted); margin: 6px 0 14px; font-style: italic; }
+  header .hello { margin: 0 auto; max-width: 30em; }
   h2 {
-    font-size: 1.05em; text-transform: uppercase; letter-spacing: 0.08em;
-    color: var(--accent); font-weight: normal;
-    border-top: 1px solid var(--rule); padding-top: 28px; margin: 52px 0 18px;
+    font-size: 1.2em;
+    font-weight: normal;
+    margin: 52px 0 18px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--rule);
+    letter-spacing: 0.02em;
   }
-  article { margin: 0 0 38px; }
-  article img, figure img {
-    width: 100%; height: auto; display: block; border-radius: 6px;
-    margin: 0 0 14px; background: var(--rule);
-  }
-  article h3 { font-size: 1.25em; line-height: 1.3; margin: 0 0 4px; font-weight: bold; }
-  a { color: inherit; text-decoration-color: var(--accent); text-underline-offset: 3px; }
-  a:hover { color: var(--accent); }
-  .source { color: var(--muted); font-size: 0.82em; margin: 0 0 10px; font-style: italic; }
+  article { margin: 0 0 34px; }
+  article h3 { font-size: 1.12em; line-height: 1.35; margin: 0 0 4px; font-weight: bold; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  article h3 a { color: var(--text); }
+  article h3 a:hover { color: var(--accent); }
+  .src { color: var(--muted); font-size: 0.8em; text-transform: uppercase; letter-spacing: 0.06em; margin: 0 0 10px; }
   article p { margin: 0 0 10px; }
-  .why { font-size: 0.92em; color: var(--muted); }
-  .why::before { content: "✨ "; }
-  figure { margin: 0; }
-  figcaption { font-size: 0.92em; color: var(--muted); }
-  .box { background: var(--card); border: 1px solid var(--rule); border-radius: 8px; padding: 20px 22px; }
+  .why { color: var(--muted); font-style: italic; font-size: 0.93em; }
+  img { display: block; width: 100%; height: auto; border-radius: 6px; margin: 6px 0 14px; background: var(--rule); }
+  .photo figcaption { color: var(--muted); font-size: 0.93em; font-style: italic; }
+  .photo img { margin-bottom: 10px; }
   footer {
-    text-align: center; color: var(--muted); margin-top: 64px;
-    border-top: 1px solid var(--rule); padding-top: 28px; font-style: italic;
+    margin-top: 64px;
+    padding-top: 26px;
+    border-top: 1px solid var(--rule);
+    text-align: center;
+    color: var(--muted);
   }
   @media (max-width: 480px) {
     body { font-size: 17.5px; }
-    main { padding: 32px 16px 48px; }
-    header h1 { font-size: 2.1em; }
+    .wrap { padding: 32px 18px 48px; }
+    header h1 { font-size: 2em; }
   }
 </style>
 </head>
 <body>
-<main>
+<div class="wrap">
 
 <header>
   <h1>Good Feed</h1>
-  <p class="date">sexta-feira, 25 de dezembro de 2026</p>
-  <p class="greeting">Feliz Natal, Diego! Hoje o café vem com um anjo de neve no espaço, babuínos curiosos, lontras de volta a Seul e a cidade brasileira que nasceu num 25 de dezembro.</p>
+  <p class="date">sábado, 26 de dezembro de 2026</p>
+  <p class="hello">Bom dia, Diego! Sábado pós-Natal, café passado, nenhuma pressa. Aqui vão algumas histórias boas pra começar o dia.</p>
 </header>
 
 <h2>🌌 Foto do dia</h2>
-
-<figure class="box">
-  <a href="https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/" target="_blank" rel="noopener"><img src="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&amp;h=627&amp;fit=clip" alt="A região de formação estelar Sharpless 2-106, com gás brilhante em forma de asas" loading="lazy"></a>
-  <figcaption><strong>Star Forming Region S106: The Celestial Snow Angel.</strong> A 2.000 anos-luz, uma estrela jovem com cerca de 20 vezes a massa do Sol ilumina o gás ao redor, que se abre em duas "asas", um anjo de neve cósmico bem a tempo do Natal. <em>Crédito: NASA/CXC/SAO; NASA/ESA/STScI/HST; NAOJ/Subaru; processamento L. Frattare.</em></figcaption>
+<figure class="photo" style="margin:0">
+  <a href="https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/" target="_blank" rel="noopener"><img src="https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg" alt="Starry Night, pintura de Jean-François Millet"></a>
+  <figcaption>Starry Night, de Jean-François Millet (c. 1850): meteoros, Sirius e o cinturão de Órion pintados longe das luzes de Paris, anos antes da noite estrelada de Van Gogh. (NASA APOD · Yale University Art Gallery)</figcaption>
 </figure>
 
 <h2>🔬 Ciência &amp; Espaço</h2>
 
 <article>
-  <img src="https://www.sciencedaily.com/images/1920/guinea-baboons.webp" alt="Babuínos-da-guiné" loading="lazy">
-  <h3><a href="https://www.sciencedaily.com/releases/2026/12/261222065115.htm" target="_blank" rel="noopener">Scientists discover a surprisingly human trait in baboons</a></h3>
-  <p class="source">ScienceDaily · PLOS One</p>
-  <p>At a CNRS primate station in southern France, 22 Guinea baboons could walk up to touchscreens whenever they liked and pick between puzzles of different difficulty, all paying the same food reward. Most sensibly chose the easiest one most of the time. But two baboons, Mako and Lome, kept going for the harder versions, skipping guaranteed easy snacks.</p>
-  <p>The researchers think they may be driven by "learning progress": the pleasure of getting better at something. They are careful to say comparisons with humans are tempting but premature.</p>
-  <p class="why">Curiosity for its own sake might be older than our species.</p>
+  <h3><a href="https://www.sciencedaily.com/releases/2026/12/261213035439.htm" target="_blank" rel="noopener">Hubble spots a galaxy whose heart spins sideways</a></h3>
+  <p class="src">ScienceDaily</p>
+  <p>In one spiral galaxy imaged by Hubble, the stars and gas near the center rotate at a right angle to everything else around them. Astronomers think the odd arrangement is a fossil of an ancient collision, when another galaxy merged in at a tilt and left its spin behind.</p>
+  <p class="why">Why it's cool: a galaxy that still carries the memory of a crash from billions of years ago.</p>
 </article>
 
 <article>
-  <img src="https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26786-moonfall-artwork-scouting.jpg" alt="Ilustração de um drone MoonFall sobrevoando a superfície lunar" loading="lazy">
-  <h3><a href="https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/" target="_blank" rel="noopener">NASA's MoonFall Lunar Drones Taking Shape at JPL</a></h3>
-  <p class="source">NASA</p>
-  <p>Engineers at JPL are building three rocket-powered drones, each around 250 kg, that will hop across the Moon's south polar region taking pictures and gathering science data. Their design descends from Ingenuity, the little helicopter that surprised everyone by flying dozens of times on Mars. Launch is planned for 2028.</p>
-  <p class="why">On the airless Moon you can't use rotors, so these scouts will jump on rocket thrust instead.</p>
+  <h3><a href="https://phys.org/news/2026-12-mammals-vertical-pupils-species-explanations.html" target="_blank" rel="noopener">Why do some mammals have vertical pupils? 700 species say: not for the reasons we thought</a></h3>
+  <p class="src">Phys.org</p>
+  <p>Cats, foxes and many other mammals have slit-shaped pupils, and textbooks usually explain them as a way to protect night-adapted eyes or to help ambush predators judge distance. A comparison across more than 700 mammal species found little support for either idea, and the researchers propose a different explanation instead.</p>
+  <p class="why">Why it's cool: you can check it on the nearest cat this morning.</p>
 </article>
 
 <article>
-  <img src="https://www.sciencedaily.com/images/1920/farthest-little-red-dot.webp" alt="O 'pontinho vermelho' mais distante já visto pelo James Webb" loading="lazy">
-  <h3><a href="https://www.sciencedaily.com/releases/2026/12/261214013820.htm" target="_blank" rel="noopener">James Webb spots a tiny red dot that could solve a giant black hole mystery</a></h3>
-  <p class="source">ScienceDaily · Kavli IPMU, University of Tokyo</p>
-  <p>Since 2022, Webb has been finding strange compact "Little Red Dots" in the early universe. A team led by graduate student Takumi Tanaka has now confirmed the most distant one yet, CW-LRD-z10, shining when the cosmos was only 400–500 million years old. Every previously known example was younger by at least 100 million years.</p>
-  <p>Many astronomers suspect these dots are baby supermassive black holes, so finding one this early is a clue to how the giants got so big so fast.</p>
+  <h3><a href="https://phys.org/news/2026-12-simulations-idea-womb-dark.html" target="_blank" rel="noopener">The womb may not be completely dark after all</a></h3>
+  <p class="src">Phys.org</p>
+  <p>It has long been assumed that skin, fat and muscle block virtually all light before it reaches a developing baby. New computer simulations of how light travels through the body suggest that a small amount may actually make it into the womb.</p>
+  <p class="why">Why it's cool: a quiet question about the very first environment every one of us lived in.</p>
 </article>
 
 <h2>🌱 Natureza &amp; Animais</h2>
 
 <article>
-  <img src="https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/25092114/Mongabay_Thumbnail_Gorilas_Featured-338x512.jpg" alt="Gorila-de-grauer" loading="lazy">
-  <h3><a href="https://news.mongabay.com/short-article/2026/12/congos-endangered-gorillas-get-a-ray-of-hope/" target="_blank" rel="noopener">Congo's endangered gorillas get a ray of hope</a></h3>
-  <p class="source">Mongabay</p>
-  <p>Lulingu was taken from the wild as an 18-month-old Grauer's gorilla and sold into the illegal pet trade. Rescued and slowly rehabilitated, she was eventually released into a wild group in Virunga National Park. Now she has given birth there, the first baby ever born to a Grauer's gorilla returned to the wild.</p>
-  <p class="why">Proof that years of patient rehabilitation can lead all the way back to a wild family.</p>
+  <h3><a href="https://www.sciencedaily.com/releases/2026/12/261212075410.htm" target="_blank" rel="noopener">An orphaned baby elephant was returned to her family — and they took her back</a></h3>
+  <p class="src">ScienceDaily</p>
+  <p>Researchers rescued an orphaned African elephant calf and reunited her with her family group in the wild. What followed showed just how deep elephant memory, communication and lifelong family bonds go — knowledge scientists are now using to help protect the species.</p>
+  <p class="why">Why it's cool: family, it turns out, is not only a human idea.</p>
 </article>
 
 <article>
-  <img src="https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24041805/Chimps-in-Tai-National-Park-768x512.jpg" alt="Chimpanzés no Parque Nacional de Taï" loading="lazy">
-  <h3><a href="https://news.mongabay.com/short-article/2026/12/giant-dung-beetles-help-chimpanzees-regenerate-rainforests/" target="_blank" rel="noopener">Giant dung beetles help chimpanzees regenerate rainforests</a></h3>
-  <p class="source">Mongabay</p>
-  <p>Chimpanzees in Côte d'Ivoire's Taï National Park swallow fruit and drop the seeds far away, but that's only half the story. Big tunnelling dung beetles then bury those seeds a few centimetres underground, where they turned out to be 55 to 65 times more likely to sprout than seeds left on the surface.</p>
-  <p class="why">A rainforest gardening team you'd never have guessed: apes plant, beetles dig.</p>
+  <img src="https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/27112901/original2-768x512.jpg" alt="Tigre no Nepal" loading="lazy">
+  <h3><a href="https://news.mongabay.com/2026/12/in-2026-tigers-grab-headlines-among-big-cats-in-nepal/" target="_blank" rel="noopener">In 2026, tigers grab the headlines among Nepal's big cats</a></h3>
+  <p class="src">Mongabay</p>
+  <p>Nepal now counts an estimated 429 wild tigers, up from 355 just four years earlier, with much of the growth happening in its newer national parks. Mongabay's year-end look back also covers the country's leopards and snow leopards.</p>
+  <p class="why">Why it's cool: a small country quietly making room for one of the planet's most magnificent animals.</p>
 </article>
 
 <article>
-  <h3><a href="https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/" target="_blank" rel="noopener">Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River</a></h3>
-  <p class="source">Good News Network</p>
-  <p>Otters vanished from Seoul's Han River by the mid-1980s. Since 1997 the city has been tearing out concrete embankments and planting millions of riverside trees, and the animals noticed: from a single otter spotted in 2016, counts have climbed to at least 27 this year.</p>
-  <p class="why">A megacity of ten million people made room for otters again.</p>
+  <img src="https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24071826/Low-Res_67c22f7c-f534-4722-973c-0c1eb9da1729-700x512.jpg" alt="Aranha coberta de terra" loading="lazy">
+  <h3><a href="https://news.mongabay.com/short-article/2026/12/new-spider-species-in-thailand-camouflages-itself-with-a-thick-coat-of-soil/" target="_blank" rel="noopener">A new spider in Thailand wears a thick coat of soil</a></h3>
+  <p class="src">Mongabay</p>
+  <p>Scientists have described <em>Cryptothele dorotabo</em>, nicknamed a "walking mud spider", which covers its body in a layer of earth. The coating works as camouflage, and the spider may keep it for its whole life.</p>
+  <p class="why">Why it's cool: nature's own version of a ghillie suit, worn by something smaller than a coin.</p>
 </article>
 
 <h2>🧑‍🤝‍🧑 Histórias Humanas</h2>
 
 <article>
-  <img src="https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/12/Design-sem-nome-2026-12-23T103205.715.jpg" alt="Pai e filho juntos após o transplante de medula" loading="lazy">
-  <h3><a href="https://www.sonoticiaboa.com.br/2026/12/23/pai-doa-medula-filho-leucemia-natal-familia" target="_blank" rel="noopener">Pai doa medula, salva o filho de 3 anos e ele vai passar o Natal com família</a></h3>
-  <p class="source">Só Notícia Boa</p>
-  <p>Em Presidente Prudente (SP), o pequeno Lucas, hoje com 3 anos, foi diagnosticado com leucemia mieloide aguda em outubro de 2025. O doador compatível acabou sendo o próprio pai, Heliard, e o transplante foi feito na capital paulista. Lucas terminou a quimioterapia sem rejeição e passa este Natal em casa.</p>
-  <p class="why">A mãe aproveita a história para lembrar que qualquer pessoa saudável de 18 a 35 anos pode se cadastrar no Redome.</p>
+  <img src="https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/12/Design-sem-nome-2026-12-26T112049.158.jpg" alt="Jovens oferecendo água a cães no Rio" loading="lazy">
+  <h3><a href="https://www.sonoticiaboa.com.br/2026/12/26/jovens-agua-gelada-cachorros-rua-calor-rio" target="_blank" rel="noopener">No calor do Rio, jovens saem às ruas com água gelada para os cachorros</a></h3>
+  <p class="src">Só Notícia Boa</p>
+  <p>Caio Bergantine e alguns amigos percorreram ruas do Rio de Janeiro oferecendo água com gelo, em potes de sorvete, para cães de rua no meio do calorão. O vídeo, postado no dia de Natal, passou de meio milhão de visualizações e inspirou seguidores a deixar potes de água na sombra perto de casa.</p>
+  <p class="why">Por que é legal: uma ideia simples, barata e que qualquer um pode copiar hoje mesmo.</p>
 </article>
 
 <article>
-  <img src="https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-26.jpg" alt="Aiden Silverton com doações de meias" loading="lazy">
-  <h3><a href="https://www.goodnewsnetwork.org/sock-kid-aiden-silverton-20836-winter-items/" target="_blank" rel="noopener">17-Year-Old 'Sock Kid' Collects and Donates More than 20,000 Winter Items Over 10 Years</a></h3>
-  <p class="source">Good News Network</p>
-  <p>At seven, Aiden Silverton of Kentucky noticed a homeless man with a hole in his sock and spent $40 of paper-route money on new pairs. That first drive brought in 396 pairs. Ten winters later, his annual "Sock it to Winter" campaign has gathered more than 20,000 warm items, and this year's, his last before college, is one of the biggest.</p>
+  <img src="https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/12/4da823e8-26fe-48fb-9bc4-612a95b5f2c3.jpeg" alt="Equipe de hamburgueria" loading="lazy">
+  <h3><a href="https://www.sonoticiaboa.com.br/2026/12/26/garcom-derruba-bebida-cliente-equipe-emociona" target="_blank" rel="noopener">Jovem derruba bandeja em cliente e recebe a melhor reação da equipe</a></h3>
+  <p class="src">Só Notícia Boa</p>
+  <p>Henrique, funcionário de uma hamburgueria em Guaratiba (RJ), derramou chope em um cliente e, em vez de bronca, foi acolhido pelo gerente e pelos colegas. O dono do lugar publicou o vídeo, que já passou de 12 milhões de visualizações.</p>
+  <p class="why">Por que é legal: um lembrete de como um bom ambiente de trabalho muda o dia de alguém.</p>
 </article>
 
 <article>
-  <img src="https://images.aeonmedia.co/images/379a23d7-0e71-4f26-8863-d3bb6ed9c6f3/penny-here-landscape-1-v2.jpg?width=1200&amp;quality=75&amp;format=auto" alt="Penny, de 95 anos, na costa de Big Sur" loading="lazy">
-  <h3><a href="https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny" target="_blank" rel="noopener">Penny, here</a></h3>
-  <p class="source">Aeon Video · dir. Jackson Kroopf · 19 min</p>
-  <p>Penny Vieregge is 95 and lives on California's wild Big Sur coast. In this quiet short documentary she improvises at the piano, recites the Persian poet Hafiz and talks about old age with real openness. There's almost no narration, just her, the ocean and the music.</p>
-  <p class="why">Perfect for a slow Christmas afternoon.</p>
+  <h3><a href="https://www.goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria/" target="_blank" rel="noopener">Bhutan becomes the 48th nation certified malaria-free</a></h3>
+  <p class="src">Good News Network</p>
+  <p>The World Health Organization has certified the Himalayan kingdom of Bhutan as free of malaria, the result of some six decades of patient public-health work. The disease was once a serious problem in the country's warm southern lowlands, despite Bhutan's famous mountains.</p>
+  <p class="why">Why it's cool: proof that slow, unglamorous persistence can end an ancient disease.</p>
 </article>
 
 <h2>🛠️ Tecnologia, História &amp; Curiosidades</h2>
 
 <article>
-  <img src="https://super.abril.com.br/wp-content/uploads/2026/12/SI_494_Oraculo_Numeros_nos_teclados.jpg" alt="Teclados de calculadora e telefone lado a lado" loading="lazy">
-  <h3><a href="https://super.abril.com.br/coluna/oraculo/por-que-a-ordem-dos-numeros-nas-calculadoras-e-diferente-dos-telefones/" target="_blank" rel="noopener">Por que a ordem dos números nas calculadoras é diferente dos telefones?</a></h3>
-  <p class="source">Superinteressante · Oráculo</p>
-  <p>O 7-8-9 no alto das calculadoras vem das máquinas de somar mecânicas do fim do século 19, e provavelmente foi só uma convenção que pegou. Já o 1-2-3 no topo do telefone foi decidido de propósito: em 1960, o Bell Labs testou vários arranjos com voluntários e concluiu que esse era o mais fácil de usar.</p>
-  <p class="why">Agora você vai reparar nisso toda vez que abrir a calculadora do celular.</p>
+  <h3><a href="https://www.sciencedaily.com/releases/2026/12/261219011211.htm" target="_blank" rel="noopener">Ordinary wood turned into a transparent, flexible supermaterial</a></h3>
+  <p class="src">ScienceDaily</p>
+  <p>Researchers in Sweden transformed lightweight wood into a material that is see-through, bendable and strong, with a strength-to-weight ratio close to that of aluminum. They see it as a possible replacement for some conventional plastics.</p>
+  <p class="why">Why it's cool: the humble tree, reimagined as a window.</p>
 </article>
 
 <article>
-  <img src="https://img.atlasobscura.com/zLeNkV-cqAB7_9sJnPfukhLqmF6g8e5Ej_rZv6iHxqI/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy80ZGZj/Y2U4Mi1lOTZlLTQy/YjUtYmMxZi02ZWM5/YWNkZGY4OWY4ZGVk/YzcyYTM1ZGY4MjUz/MWRfQmFsYm9hX0lz/bGFuZF9GZXJyeV9C/b2F0LmpwZw.jpg" alt="Balsa da Balboa Island" loading="lazy">
-  <h3><a href="https://www.atlasobscura.com/places/balboa-island-ferry" target="_blank" rel="noopener">Balboa Island Ferry</a></h3>
-  <p class="source">Atlas Obscura · Newport Beach, California</p>
-  <p>The same family has run this tiny harbor crossing, about 250 metres, since 1919, making it Newport Beach's oldest continuously operating business. Its three wooden double-ended boats date from the 1950s and are now being converted to electric power, on track to become California's first all-electric ferry fleet.</p>
-</article>
-
-<article>
-  <img src="https://super.abril.com.br/wp-content/uploads/2026/12/SI_pisca-pisca-natal_site.jpg" alt="Luzes de Natal" loading="lazy">
-  <h3><a href="https://super.abril.com.br/historia/por-que-o-natal-e-comemorado-no-dia-25-de-dezembro/" target="_blank" rel="noopener">Por que o Natal é comemorado no dia 25 de dezembro?</a></h3>
-  <p class="source">Superinteressante</p>
-  <p>Há duas explicações principais. Uma diz que a Igreja escolheu a data para fazer frente a festas pagãs romanas, como a do Sol Invicto. A outra é uma conta: alguns cristãos antigos acreditavam que Jesus fora concebido em 25 de março, e nove meses depois cai em 25 de dezembro. O registro mais antigo das duas festas está no mesmo calendário romano, de 354, então é difícil saber qual veio primeiro.</p>
+  <img src="https://super.abril.com.br/wp-content/uploads/2025/11/2411-celular-layout_site.jpg" alt="Pessoa olhando o celular" loading="lazy">
+  <h3><a href="https://super.abril.com.br/comportamento/nossa-atencao-e-menor-que-a-de-um-peixe-dourado-entenda-como-surgiu-o-mito/" target="_blank" rel="noopener">Nossa atenção é menor que a de um peixe-dourado? Entenda como surgiu o mito</a></h3>
+  <p class="src">Superinteressante</p>
+  <p>Em 2015, jornais do mundo todo repetiram que o foco humano tinha caído para oito segundos, menos que os nove de um peixe-dourado. A Super refaz o caminho do número: ele aparecia num infográfico de um relatório da Microsoft, atribuído a uma fonte que ninguém conseguiu confirmar. A atenção pode até estar mudando, mas por motivos e em números bem diferentes do boato.</p>
+  <p class="why">Por que é legal: uma pequena aula de como um dado inventado dá a volta ao mundo.</p>
 </article>
 
 <h2>🎨 Arte &amp; Design</h2>
 
 <article>
-  <img src="https://img.atlasobscura.com/Aj1wtnmQxg37pTYr6DWizyKcDP1xRQWZN0QWpHKI0bc/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy8zMGE0/MDc0ZC03ZTI3LTRk/ZjctYWQyMy01MjQx/MTM3YWY3MDE3ODYy/ZDYzOWYyYWVlYzdj/YjVfSU1HXzUxMTEu/anBlZw.jpg" alt="Maquete do Brick Man de Antony Gormley" loading="lazy">
-  <h3><a href="https://www.atlasobscura.com/places/maquette-for-the-leeds-brick-man" target="_blank" rel="noopener">Maquette for the Leeds Brick Man</a></h3>
-  <p class="source">Atlas Obscura · Leeds, England</p>
-  <p>In 1986 Antony Gormley proposed a 120-foot hollow man made of bricks to stand near Leeds station, years before his famous Angel of the North. The city turned it down in 1988, so the giant was never built. What survives is this life-size clay-and-cement model in Leeds Art Gallery: a quiet two-metre figure standing in for a colossus that never was.</p>
+  <img src="https://img.atlasobscura.com/ddcQ-jQKgpMR5O4pABXo3HA5dLaTs8CX4VUc4lTbBG8/rs:fill:300:200:1/g:ce/c:2358:1572:nowe:837:614/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy80YTdm/M2ZhNS05MTQ0LTQy/ZjctYjNkYS0xOTM0/NWY0MmEyNjBjZDZl/ZTFhNTJjOGVkN2Qz/N2FfMTAtZW50cmFu/Y2UuanBn.jpg" alt="Entrada do espaço Revolution, em Tbilisi" loading="lazy">
+  <h3><a href="https://www.atlasobscura.com/places/revolution-tbilisi" target="_blank" rel="noopener">Revolution: a music and art venue hidden inside a bridge in Tbilisi</a></h3>
+  <p class="src">Atlas Obscura</p>
+  <p>Inside the Nikoloz Baratashvili Bridge in Georgia's capital there is a space that hosts everything from punk gigs to photography exhibitions. It has been a cultural hideout since 1968, when Gaioz Kandelaki opened what is remembered as the city's first underground jazz club there.</p>
+  <p class="why">Why it's cool: half a century of music humming underneath the traffic.</p>
 </article>
 
 <article>
-  <img src="https://img.atlasobscura.com/vp_nxfISg9VJvnKqXWLUZLkHLEqlGKncXO5Ij6GCs_A/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9iMGMw/YmM1Ni03ZDc2LTQ1/ZGMtOTFmNS1kMmY1/YzYxMGI2M2NmZjZi/NDg2MjZlNWVlMDAx/MDRfSU1HXzE5MDAu/anBlZw.jpg" alt="Enoura Observatory, em Odawara" loading="lazy">
-  <h3><a href="https://www.atlasobscura.com/places/enoura-observatory" target="_blank" rel="noopener">Enoura Observatory</a></h3>
-  <p class="source">Atlas Obscura · Odawara, Japan</p>
-  <p>Photographer and artist Hiroshi Sugimoto designed this hillside complex overlooking the sea: terraced grounds, long modern galleries, a stage and a tea-ceremony room. It's run by the foundation he created to keep traditional Japanese arts alive, and it blends ancient materials with very contemporary architecture.</p>
-  <p class="why">Somewhere to add to the "one day" travel list.</p>
+  <img src="https://www.thisiscolossal.com/wp-content/uploads/2026/07/popup.gif" alt="Livro pop-up gigante" loading="lazy">
+  <h3><a href="https://www.thisiscolossal.com/2026/12/our-favorite-stories-of-2026/" target="_blank" rel="noopener">Colossal's favorite stories of 2026</a></h3>
+  <p class="src">Colossal</p>
+  <p>The editors of Colossal look back at the year's most loved art stories: a flipping iceberg in Greenland, Lucy Sparrow's supermarket made entirely of felt, and the world's largest pop-up book at the Los Angeles Public Library. There's also a community project that stitched nearly 11,000 fabric birds and a book devoted to the bodega cats of New York.</p>
+  <p class="why">Why it's cool: a whole year of wonder in one leisurely scroll — perfect for a slow Saturday.</p>
 </article>
 
 <h2>📜 Neste dia</h2>
-
-<div class="box">
-  <p style="margin:0"><strong>25 de dezembro de 1599:</strong> é fundada, num dia de Natal, a cidade que por isso mesmo ganhou o nome de <a href="https://pt.wikipedia.org/wiki/Natal_(Rio_Grande_do_Norte)" target="_blank" rel="noopener">Natal</a>, no Rio Grande do Norte. A fundação foi marcada por uma missa no lugar onde hoje fica a Igreja Matriz de Nossa Senhora da Apresentação. Hoje a "Cidade do Sol" faz 427 anos.</p>
-</div>
+<article>
+  <h3><a href="https://pt.wikipedia.org/wiki/R%C3%A1dio_(elemento_qu%C3%ADmico)" target="_blank" rel="noopener">26 de dezembro de 1898: os Curie anunciam o rádio</a></h3>
+  <p class="src">Wikipédia</p>
+  <p>Neste dia, Marie e Pierre Curie comunicaram à Academia de Ciências de Paris a descoberta de um novo elemento, detectado no minério de pechblenda e batizado de rádio, por causa da intensidade da sua radiação. Meses antes, o casal já havia identificado o polônio; isolar o rádio puro levaria ainda anos de trabalho paciente. Essa pesquisa abriu caminho para a física nuclear e para tratamentos médicos com radiação.</p>
+</article>
 
 <h2>📖 Leitura longa</h2>
-
 <article>
-  <img src="https://images.aeonmedia.co/images/911607cc-e88d-4daf-b39e-5da431d46957/essay-dynamite.jpg?width=1200&amp;quality=75&amp;format=auto" alt="Ilustração sobre risco" loading="lazy">
-  <h3><a href="https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk" target="_blank" rel="noopener">What is a non-foolish risk?</a></h3>
-  <p class="source">Aeon · Duncan Pritchard</p>
-  <p>Philosopher Duncan Pritchard starts with a puzzle: Alex Honnold's rope-free climb of El Capitan was obviously very risky, yet he was very unlikely to fall. So risk can't just be probability. Pritchard argues it's about how easily things could go wrong, and that skill lowers the odds without removing the danger.</p>
-  <p>He then turns to the big life risks, like marrying, changing careers or moving countries. These can never be made safe, but taken thoughtfully they are reasonable and even admirable, and we need them to flourish.</p>
-  <p class="why">A good essay to think over as the year closes.</p>
+  <img src="https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17075005/image005-scaled-1-768x512.jpg" alt="Damão-arborícola de Zanzibar" loading="lazy">
+  <h3><a href="https://news.mongabay.com/2026/12/strange-laughter-zanzibars-small-furry-elephant-cousin-could-fall-silent/" target="_blank" rel="noopener">'Strange laughter': Zanzibar's small, furry elephant cousin</a></h3>
+  <p class="src">Mongabay</p>
+  <p>Tree hyraxes look like oversized guinea pigs, are distant relatives of elephants, and fill the night forest with eerie, laughing calls. Zoologist Hanna Rosti and colleagues suspect that the ones living in Zanzibar's Jozani forest may be a species of their own, distinct from their Kilimanjaro cousins. This unhurried feature follows the researchers into caves in ancient coral bedrock, the animals' rare refuge, in a patch of forest under 100 hectares.</p>
+  <p class="why">Why it's cool: a mystery animal you've probably never heard of, and a gentle portrait of field science.</p>
 </article>
 
 <footer>
   <p>Pronto, é isso por hoje ☕</p>
-  <a href="editions/2026-12-24.html">← Edição anterior (24 de dezembro)</a>
+  <a href="editions/2026-12-25.html">← Edição anterior (25 de dezembro)</a>
 </footer>
 
-</main>
+</div>
 </body>
 </html>
